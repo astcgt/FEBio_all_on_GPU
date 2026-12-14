@@ -1,5 +1,5 @@
 {
- "source_commit": "ad64641",
+ "source_commit": "159f983",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,7 +7,7 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "ede2b7e476cb994011fab5d72d0bd114970c54b77ae9adc6dc56208afa16aa64"
+   "sha256": "5e311e95332c22bf6ad77d9a62a97c1da6720c96884479b4bb220a05c53cf3ee"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
@@ -243,139 +243,139 @@
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
-   "sha256": "4317956c61919d67b2f0966f3a6e3f7be45adc0b843c5f4b2d7a8afe71ab6195"
+   "sha256": "6a72bc4a7a4d264ed134e95a8182fa1a9978c6d0a54e4dc3c9b6b89e2603a5ab"
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_PREREGISTRATION.md",
-   "sha256": "8060480e4abd47757e30e40ba295acba73c086fad5038ce1fc877376a60604d6"
+   "sha256": "00beac9cdb560e1dd594e879884e6b526e82e551c74d0a6db3898de0f623f8e2"
   },
   "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md",
-   "sha256": "9b58b8ecc8ced0c5058e0eac13299517f163dfb46e054a3a37c078888d6887d2"
+   "sha256": "eeaee013bd2d80b2a1c2e3ae89005998cb96de3ceb39d2aba95d596943cbd1fe"
   },
   "results/gpufe_verify/v2/GPUFE_STAGE1A_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_STAGE1A_PREREGISTRATION.md",
-   "sha256": "3cdac8d1a5eceae0843bbdee0ce2b743d11bc8138bedd2a7e7829a3c3e3132fe"
+   "sha256": "b59d5a339eb865bf96bbad13c5750dd95ee61ab5eabc7530af1e0acdaab99452"
   },
   "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md",
-   "sha256": "60f57065120086ebf2a51ed5b2ea060d17f43908f12a2274352315c3336e8aa8"
+   "sha256": "69bd53afa57dc48d8c6d63a965a73f3b2942fd11b8de12a5abe1bf27e219adb9"
   },
   "results/gpufe_verify/v2/GPUFE_V11_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V11_PREREGISTRATION.md",
-   "sha256": "43607c4bfa9e030ac96216d1f6b1c47109e1f38556dcd8258fa71d2fe9f2b2a0"
+   "sha256": "923107476f30d12fe92fea29e0116cd005bc986097e5fdef5c335f390ffcb34d"
   },
   "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md",
-   "sha256": "a27b24fddce3e47c2d964124621f27750b1fea823fd5938202412046f376c59f"
+   "sha256": "beacbaa3f35be8d24d49098f34907f0fdea05f063d720ce2a437170cd6ad662e"
   },
   "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
-   "sha256": "ce93cf6fe2179d1d012eba1564436b5f2ddd1897f273c3ae417475d5b018a5ea"
+   "sha256": "903df0480c0126cf5119ddb0d73d339d0e87aa0d4a55eaff92deaf5eb8e3676b"
   },
   "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md",
-   "sha256": "1458893ace1563b5a7536c4e321944b226479f63bdf4f573f8b934561bdd009e"
+   "sha256": "0edc28c49721c42efa22a369951e4d3dc47e9ad0e84e90f074b594a214b910dd"
   },
   "results/gpufe_verify/v2/GPUFE_V15_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V15_PREREGISTRATION.md",
-   "sha256": "a965bae25d5cd62755f2bc8be4ef36e9484650f30b76fd1c4a14eb67fd095049"
+   "sha256": "c896c71f16620829e02ec7b972f66e7cd4b96ed4a13d6b9a82c8397884db19dc"
   },
   "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md",
-   "sha256": "387a0a74f57979648a3fd94b2b39a7e621adf3c1dd0c3abd8a87343f5d63edef"
+   "sha256": "26be9ab96b4a6bc3c8888df2681ccd90517d3c9f3bc007841fb2f7c07ba53aea"
   },
   "results/gpufe_verify/v2/GPUFE_V16_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V16_PREREGISTRATION.md",
-   "sha256": "e8a0b751026fd7181e91c67c3e370d835e4303c8c8b68c194da21e3ef9ad503a"
+   "sha256": "3a224afa272f40f89cef2b9e18cae41639ba0153650f5556cba42074e96d7b6c"
   },
   "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md",
-   "sha256": "c5f47fe6b268dcd5e7de2e277858c115f70089fa6c00f009d40d3e4fc63511a3"
+   "sha256": "a0515230385af69b8d65935b986f39a65ec307c9c6dabc55d02d023fe96b6de3"
   },
   "results/gpufe_verify/v2/GPUFE_V19S_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V19S_PREREGISTRATION.md",
-   "sha256": "a076447f0afc3f2d15a6e85d741e86d41d6bb9891c2e930612bed72c42e997c1"
+   "sha256": "f90ab1a31b811d75c238865602aef504fbf810b9213fc670d8a560f20424b34d"
   },
   "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md",
-   "sha256": "c3a64aebf20ad5dec7aa898b0407612e56e1f8aebcdbe458f43d4f325f04947b"
+   "sha256": "95f20f63b532ff243c073683719a0e1eaf54be2b0b92e117380549310126d19d"
   },
   "results/gpufe_verify/v2/GPUFE_V19_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V19_PREREGISTRATION.md",
-   "sha256": "ed68bbf0faf363cdd4331aeeee41c4bf3feca3a1bab8df096bb2c32886e89593"
+   "sha256": "05cc7b61e032fd28fdd00b95b97e67c56beb3b79e774084bf1252c2ecfa26c1d"
   },
   "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md",
-   "sha256": "43ceeb6e0efc1dadf5cc4453d92682c1ac39f4efd995d80ff035896cefbf22b6"
+   "sha256": "03e62eb76cca620af27c698aceec16532f00dc16dd2b549384a93609f6670314"
   },
   "results/gpufe_verify/v2/GPUFE_V21A_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21A_PREREGISTRATION.md",
-   "sha256": "d784ee3df5196ad091f9aa602d1380f4c9b68086e9c211550b5e3ec761698368"
+   "sha256": "5cb90b0bfb96c43162f0fa7997272973b2ca07acc65f3272f2783e77841e1aa5"
   },
   "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md",
-   "sha256": "205199cd013e18dd48b6ee98d0c874411528cf3f32990a2d52e18284917d0c27"
+   "sha256": "f0b1874ac9629adf92d8f5d951d3fae5b625d7cef34f01905666bc9a4a1661c5"
   },
   "results/gpufe_verify/v2/GPUFE_V21C_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21C_PREREGISTRATION.md",
-   "sha256": "b1ec8cb256cc82617c3770041e2bb27287b03c46184080a3eb8ea5579adc1269"
+   "sha256": "6058f1f1cf70aa6c9056bf9b813c0bcaf7ff16bfdfb59fd90d0460e4e21ff7af"
   },
   "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md",
-   "sha256": "d7a45fabdb8dfcc3a633a0021aad87e5a593301944cbca8e92626f685d19dfdb"
+   "sha256": "2b1158715dba48ce15dc46b9cf4e9f1122bbb31cc3d34b330786d32c657a99f7"
   },
   "results/gpufe_verify/v2/GPUFE_V21D_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V21D_PREREGISTRATION.md",
-   "sha256": "779481d48d807d8448dd87dc0f27e4d2567aa4d94d83ecbf8740dc6f8fc2bb3b"
+   "sha256": "e9422914e2d020dfa1827b0c097216767760e4c5bcfa092feebdb97fc32a2426"
   },
   "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md",
-   "sha256": "c41161db158ee0cc6ac0be36f14a2071c1040b355ddcce142e2ab32493bcef29"
+   "sha256": "0155d18949e86cb27a760292e3beb7546988a5495e64339eea6866cced3e26d8"
   },
   "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md",
-   "sha256": "998c0e27b4d812f5d63b04b9c3f7d07a10f4ff4ef5246275dc1d1ebd77410eae"
+   "sha256": "743a1f9903ce929e55d579127bff8f3d3bbca6f3a0c5e65435d27287d7ef61f9"
   },
   "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md",
-   "sha256": "61b2ec21280b977258244e6b5b0cec78153495286d6552f8284ab54ce9810a4b"
+   "sha256": "3c756ab7882854356f6a6a130752d278e912dff783fd9fedb84ba63009f7ec56"
   },
   "results/gpufe_verify/v2/GPUFE_V2B2_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2B2_PREREGISTRATION.md",
-   "sha256": "d56f6d4ea073a57a54c5af5c8025cb4eaf58e3c46b37aa8e31dbf8db60daf313"
+   "sha256": "cd92051b23590bca6bea53f562ebffa14dfdcbbf549a1416906e5eb9c6a7ae4a"
   },
   "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md",
-   "sha256": "422dc96c7c938c007c4e901d9483b2dea7f2e1a200649377a059f820789c7e9a"
+   "sha256": "d099a56b7f343547b7ba4349e14b8549d141a859c0963ed41ff44eeebb78d3ae"
   },
   "results/gpufe_verify/v2/GPUFE_V2B_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2B_PREREGISTRATION.md",
-   "sha256": "b80d3cf599ca2d1dd6e0a9101e231f22fc4e852427667413d88081bc5bfc57c0"
+   "sha256": "2c4da052ea0d8f01ec61e53ca11bfd3be72fba91b218910898d8a7ccff908c6b"
   },
   "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md",
-   "sha256": "b8d16547aff39d557ef507833fe423e78b8f3da9a7351a8cb2041542a7d0e2e8"
+   "sha256": "fb7d7e949234d99d1fa90bc0bcf5b414862658262821b56319697ed8315db9c8"
   },
   "results/gpufe_verify/v2/GPUFE_V3_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V3_PREREGISTRATION.md",
-   "sha256": "eecb479167d7aaf84bf4b761da9626c43e615718352824ead35445b11274e132"
+   "sha256": "eb1d7d5e1c3b065afb556983dda62bf3d2b87b4b6377d0755e8dc9177ffb6044"
   },
   "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md",
-   "sha256": "a793fe6895d1b86d5fc778d15c4cff295c0696d3ccf7aa56317719b4723f99e4"
+   "sha256": "54dcc85023cc987440198de5df1decda5aa841bab672f43224d8990f8ca93abf"
   },
   "results/gpufe_verify/v2/GPUFE_V7_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V7_PREREGISTRATION.md",
-   "sha256": "8ca0993308889d40a08a06ac6b2e8d7c2a3ff0e7064fad6b18b6b1df075bb952"
+   "sha256": "3e6ca358cc5fa3cdce125b5ae9adf0ec62d8884355cc0ab0f33fd894d97f32ba"
   },
   "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
-   "sha256": "d590928edf0285a2d7696a397fac63ce452dd291b0751d8bfdef0c4a7b2348a1"
+   "sha256": "a8accacf699e73160d83b1c6f795a5c28cb4aa688defca747ce3f7be5222622d"
   },
   "results/gpufe_verify/v2/GPUFE_V8V9_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V8V9_PREREGISTRATION.md",
-   "sha256": "32f72ab175034ac537d4ae6ec9153b2a8fd0fbf3029673f50c3c09d48b936375"
+   "sha256": "b59e781a02e56e7b1aafcb24868fccc5b7180e7fdaa10b8cb4f195f0e4f4d73d"
   },
   "results/gpufe_verify/v2/v11_reg_a.json": {
    "source": "results/gpufe_verify/v2/v11_reg_a.json",
@@ -564,6 +564,10 @@
    "why": "internal tool name removed"
   },
   {
+   "file": "docs/GPUFE_VERIFICATION_PLAN.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
    "file": "results/gpufe_verify/status.json",
    "why": "withheld_records added, note reworded"
   },
@@ -592,6 +596,34 @@
    "why": "new location"
   },
   {
+   "file": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_CTL2X_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_STAGE1A_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V11_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
    "file": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
    "why": "path of the block deck / wording: work/agents/verifier/v07_stick_creep.py"
   },
@@ -600,8 +632,116 @@
    "why": "path of the block deck / wording: 驗證者角色的方塊算例"
   },
   {
+   "file": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V15_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V16_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V19S_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V19_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
    "file": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md",
    "why": "absolute server paths rewritten as relative paths"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21A_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21C_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21D_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V2B2_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V2B_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V3_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V7_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V8V9_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
   }
  ],
  "withheld": {
