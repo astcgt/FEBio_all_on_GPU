@@ -1,0 +1,232 @@
+{
+ "note": "Status of the gpufe verification items (plan docs/GPUFE_VERIFICATION_PLAN.md); gpufe/verify/status.py prints the count sentence and checks the records. withheld_records: held back in this public copy.",
+ "restriction": "R04 stays: gpufe results are not used to rank a design or to give a verdict; label GPUFE suspended",
+ "items": {
+  "V1": {
+   "status": "DEV"
+  },
+  "V2": {
+   "status": "FAILED_PART",
+   "audit": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md",
+   "note": "V2a not started. V2b registered twice 2026-12-14: first not computable (16 of 48 units judged; designs chosen by file existence, most FEBio windows stopped early); second on 4 designs chosen from FEBio-only facts (12 fixed units, 131 states, sliding force 5.6-92.7 N): the node rule (contact_points=\"nodes\", the default point rule; run with the FEBio penalty rule and rounding 1e-5 mm, both non-default) not passed (max e_F 0.87, 11 of 12 units above 0.05); the integration-point laws (options, off by default, frictionless only) within 0.05 (master normal max 0.019, slave normal max 0.011). Tied interfaces and facet joints not tested (no force in the FEBio plot file). PI pending item 61"
+  },
+  "V3": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md"
+  },
+  "V4": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md"
+  },
+  "V5": {
+   "status": "DEV"
+  },
+  "V6": {
+   "status": "OPEN"
+  },
+  "V7": {
+   "status": "PASSED",
+   "note": "registered 2026-12-14: with the option deterministic (off by default) repeated runs are bit-identical (tied p063: same GPU twice and another GPU of the same model; friction p038 extension: same GPU twice); with the default settings two runs differ by 1.2e-4 mm and 0.003 mm (not passed against 1e-6)",
+   "audit": "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md",
+   "caveat": "passed only with the option deterministic on (off by default; on for runs that are compared); with the default settings two runs differ by 1.2e-4 mm and 0.003 mm and the item does not pass",
+   "caveat_zh": "只有打開 deterministic 選項才通過（預設關；要互相比較的計算一律打開）；預設設定下兩次計算差 1.2e-4 與 0.003 mm，不通過"
+  },
+  "V8": {
+   "status": "FAILED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14 (own decks; the public models named in the plan were not used): on two decks with meshes that do not match, every gpufe configuration is above 1 % (largest element stress deviation: node rule 10 to 16 %, integration-point options 7 to 11 % and 5 to 7 % on matching meshes, where the node rule is exact); FEBio itself 0.27 % and 1.2 %. The third deck (triangle master, described only) is void: its tetrahedral mesh was not conforming (v0809_meshcheck_nl3.json). Development with a conforming triangle master (no verdict): FEBio 1.4 to 4.9 %, integration-point options equal to FEBio, node rule 10 to 19 %"
+  },
+  "V9": {
+   "status": "FAILED_PART",
+   "audit": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14 (own decks): the shipped defaults (static steps: rounding 0.005 mm) not passed, contact width 1.03 and 1.21 elements too large, load 20 and 25 % above FEBio; with the rounding of the dynamic production steps (contact_delta=1e-5, not the static default) the node rule and both integration-point options are within 1 % of the Hertz peak pressure and 0.5 element of the width (FEBio: 3 %, 0.34 element)"
+  },
+  "V10": {
+   "status": "OPEN"
+  },
+  "V11": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14: Newton solver, node rule, shipped defaults; two-block deck of gate 1c, static steps; mu 0.2, 0.3, 0.35, 0.5 at two loads (normal force about 7 N and 28 N): tangential / normal force within 1.27 % of mu (threshold 2 %); with rounding 1e-5 mm within 1.06 %. One deck family only; the error grows with the load (0.27 % at 7 N, 1.27 % at 28 N)"
+  },
+  "V12": {
+   "status": "FAILED_PART",
+   "audit": "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14 (block deck of the verifier role, static steps, force control, mu 0.3, normal force 6 N): with the shipped defaults a soft block (10 MPa) held at 0.9 of the friction limit drifts 0.047, 0.082, 0.115 mm in the hold for 10, 20, 40 increments (threshold 0.01 mm) and 0.021 to 0.024 mm over three load cycles; the other three cases (soft block at 0.5; 650 MPa block at 0.5 and 0.9) stay within 0.0018 mm. With the option friction_anchor=\"return_map\" (off by default) all four cases pass: drift at most 0.00073 mm, at most 0.00025 mm between the increment counts"
+  },
+  "V13": {
+   "status": "OPEN"
+  },
+  "V14": {
+   "status": "OPEN"
+  },
+  "V15": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14 (shipped defaults; block decks 10 and 650 MPa at 0.5 and 0.9 of the friction limit, normal force 8 N, 160 increments; sliding decks mu 0.35 and 0.2): a deck turned by 10 degrees gives the turned answer within 7e-12 mm (threshold 0.001 mm); contact forces are objective to 3e-13; energy balance within 0.76 % (threshold 1 %); the dissipation books of the test never fall below -0.44 % of the external work (allowance -1 %); sliding dissipation equals mu x normal force x travel within 0.19 %. Every read-out has a control that fired. The leg with friction_anchor=\"return_map\" passes too. Not tested: a rigid rotation of the pair during a run",
+   "caveat": "the plan says dissipation >= 0; the registration allowed -1 % of the external work and read -0.45 %, which a later development run traced to the starting point of the test's own books (touching surfaces already carry a contact force of 3.2 N from the rounded penalty; with the books started there the lowest value is -0.0001 %); 160 increments were chosen from development runs; a rigid rotation of the contact pair during a run was not tested",
+   "caveat_zh": "計畫寫耗散 ≥ 0；註冊容許到外功的 −1 %，量到 −0.45 %，事後開發查明是測試程式記帳起點造成的（兩個面剛貼著時圓角懲罰已有 3.2 N 接觸力；起點改對後最低 −0.0001 %）；增量數 160 是看開發結果選的；計算途中整對接觸剛體轉動沒有考"
+  },
+  "V16": {
+   "status": "FAILED_PART",
+   "audit": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md",
+   "note": "registered 2026-12-14 (three sliding decks on which FEBio keeps the fixed increments; only the third carries a difference to explain: on the first two the shipped defaults already agree with FEBio to 0.32 % and 0.31 %, whatever the anchor rule): gpufe with FEBio's anchor rule (a new stick point for every node in every increment, and again after the first line search; put in by the test program) differs from FEBio 4 as shipped by 0.32 %, 0.31 % and 1.05 % of mu (threshold 1 %): the third deck is above the threshold, on the sliding plateau. Without the second reset the third deck differs by 10.4 %, with the shipped defaults by 7.4 %. Second pair (not in the plan, pending item 65): return_map against the stick-memory FEBio build 0.39 % on one deck, 19.2 % on the second (that FEBio run dips to 0.24), not computable on the third (that FEBio run does not finish)"
+  },
+  "V17": {
+   "status": "NOT_GPUFE"
+  },
+  "V18": {
+   "status": "OPEN"
+  },
+  "V19": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md",
+   "caveat": "the first registered verdict was not passed (the check \"a run with and without plot output is the same run\" failed 2 of 2); a second registered check (state bit-identical before and after every plot call, 580 of 580) passed, and the status was raised by the rule written in that registration",
+   "caveat_zh": "第一次註冊判定是不通過（開與不開輸出各算一次的比較 2 個都沒過）；第二次註冊改量「每次輸出前後狀態逐位元相同」（580 筆全過），依該註冊寫死的規則升為通過",
+   "note": "plan criterion (FEBio data through the writer: same verdict output) passed 3 of 3; exporter stress / strain 3 of 3; read-in of gpufe run directories 2 of 2"
+  },
+  "V20": {
+   "status": "FAILED_PART",
+   "audit": "results/gpufe_verify/v2/GPUFE_V20B_CONCLUSION_AUDIT.md",
+   "note": "details withheld in this public copy (they rest on FEBio findings not yet released)"
+  },
+  "V21": {
+   "status": "FAILED_PART",
+   "note": "part V21a failed twice (V21A, V21D); cause test V21C void; other parts open"
+  },
+  "V22": {
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md"
+  },
+  "V23": {
+   "status": "OPEN"
+  }
+ },
+ "sub_items": {
+  "V5b": {
+   "sub_item_of": "V5",
+   "status": "PASSED",
+   "audit": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md"
+  }
+ },
+ "registered": [
+  {
+   "name": "V22",
+   "item": "V22",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V21A",
+   "item": "V21",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V21C",
+   "item": "V21",
+   "verdict": "無法判定",
+   "audit": "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V21D",
+   "item": "V21",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "STAGE1A",
+   "item": "V4, V5b",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V3",
+   "item": "V3",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "CTL2X",
+   "item": "controls of V3, V4, V5b (no item passes by it)",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V19",
+   "item": "V19",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V19S",
+   "item": "V19",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V7",
+   "item": "V7",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V20",
+   "item": "V20",
+   "verdict": "算不出",
+   "audit": "results/gpufe_verify/v2/GPUFE_V20_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V20B",
+   "item": "V20",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V20B_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V2B",
+   "item": "V2",
+   "verdict": "算不出",
+   "audit": "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V2B2",
+   "item": "V2",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V8V9",
+   "item": "V8, V9",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V11",
+   "item": "V11",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V12",
+   "item": "V12",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V15",
+   "item": "V15",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V16",
+   "item": "V16",
+   "verdict": "不通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md"
+  }
+ ],
+ "withheld_records": [
+  "results/gpufe_verify/v2/GPUFE_V20B_CONCLUSION_AUDIT.md",
+  "results/gpufe_verify/v2/GPUFE_V20_CONCLUSION_AUDIT.md"
+ ]
+}

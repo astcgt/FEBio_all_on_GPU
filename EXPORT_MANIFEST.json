@@ -1,0 +1,628 @@
+{
+ "source_commit": "ad64641",
+ "files": {
+  "common/xplt.py": {
+   "source": "common/xplt.py",
+   "sha256": "3a3f6c5e31f81932b39b1a8f35f8c9855b9fb808249688e4ad9b4686cfccf381"
+  },
+  "docs/GPUFE_VERIFICATION_PLAN.md": {
+   "source": "docs/GPUFE_VERIFICATION_PLAN.md",
+   "sha256": "ede2b7e476cb994011fab5d72d0bd114970c54b77ae9adc6dc56208afa16aa64"
+  },
+  "gpufe/contact.py": {
+   "source": "gpufe/contact.py",
+   "sha256": "5bff6f02471f1b1ffea65df60ddff1b12a54520dda599aa0a68c66179a1d4ae8"
+  },
+  "gpufe/feb.py": {
+   "source": "gpufe/feb.py",
+   "sha256": "09340522e3580cee734ff69567fb09a59731bfd0e7d9478152d2087b2179a9e2"
+  },
+  "gpufe/gate1_patch.py": {
+   "source": "gpufe/gate1_patch.py",
+   "sha256": "d454c5050d8108e8fac6681fe91569031c8b99f4405901aaab4f76c5c857e748"
+  },
+  "gpufe/gate1b_equilibrium.py": {
+   "source": "gpufe/gate1b_equilibrium.py",
+   "sha256": "4b70c5256f3affaf3b12aaed1a980a79469d4671a14edf3770a1287e7e6b97f6"
+  },
+  "gpufe/gate1c_friction.py": {
+   "source": "gpufe/gate1c_friction.py",
+   "sha256": "597154e378d701cc768138017eb445888aa3a96e519fd2da6527a8710a0f8664"
+  },
+  "gpufe/gate1d_stick_memory.py": {
+   "source": "gpufe/gate1d_stick_memory.py",
+   "sha256": "beced1a3e1489ca7a3bc2422b0d3e7ec3aa5666db5ab23f131283e14761cb5df"
+  },
+  "gpufe/gate1e_dynamic.py": {
+   "source": "gpufe/gate1e_dynamic.py",
+   "sha256": "1d4b37af3d30d1c06c1af3c741e9d20f3fa07ea4dbd520c4b8767b9d6643adf1"
+  },
+  "gpufe/gate2_fsu.py": {
+   "source": "gpufe/gate2_fsu.py",
+   "sha256": "5bd2851ea68d3198d4c09dfd8974ce12d952e1ea0e6e130d97e5b6be9ed8a468"
+  },
+  "gpufe/kern.py": {
+   "source": "gpufe/kern.py",
+   "sha256": "dcf861ef2221b2a4e7c94a4190bc35e0e9d006dbaf2158a12a5b2bead61a79ac"
+  },
+  "gpufe/mech.py": {
+   "source": "gpufe/mech.py",
+   "sha256": "0d4ea79bc0c79c1aa5f176eeac43b3cd61542585213ffc430c4fafa387fc26ce"
+  },
+  "gpufe/model.py": {
+   "source": "gpufe/model.py",
+   "sha256": "2e113c10f9d75b12c85e869ebff374b957dc328e01d50a355a6cb76af95f2fa7"
+  },
+  "gpufe/newton.py": {
+   "source": "gpufe/newton.py",
+   "sha256": "25c1171871d36c4e43dd282fec5f53191a4827a9062a45f9ee1e348ee8e6232a"
+  },
+  "gpufe/paths.py": {
+   "source": "gpufe/paths.py",
+   "sha256": "e852adaeed9fccc6da485c2fd821fa39d1ab051e1bb82835bf0c31db0c9b6c71"
+  },
+  "gpufe/solver.py": {
+   "source": "gpufe/solver.py",
+   "sha256": "f5855cfb449fde83e0cd9e6fcced8ba32528e083ff237c6bb28941234b3d8830"
+  },
+  "gpufe/verify/block_deck_v07.py": {
+   "source": "work/agents/verifier/v07_stick_creep.py",
+   "sha256": "52bd7167c5b76165d5fe8db7e5a4b78eda70893226ee7d6d035dbe93553415f1"
+  },
+  "gpufe/verify/febio_time_points.py": {
+   "source": "gpufe/verify/febio_time_points.py",
+   "sha256": "13a57bd523b1fbc056e658447d42c8f068792a745112ce46b30506616e31d726"
+  },
+  "gpufe/verify/prov.py": {
+   "source": "gpufe/verify/prov.py",
+   "sha256": "9d3fc7bb01bc65e3955f578b1a08a6a8a61a5c5052792f3389806889d77378e9"
+  },
+  "gpufe/verify/regrun.sh": {
+   "source": "gpufe/verify/regrun.sh",
+   "sha256": "8a2e143c80436b5ad2e58d5f21456956cb059a6e31706ceabfa3486e812ffbaa"
+  },
+  "gpufe/verify/statefp.py": {
+   "source": "gpufe/verify/statefp.py",
+   "sha256": "94cacb2ff2294c6e8d9074109b19bda787dd1a1c3d867ba35e3b2289a7695bdf"
+  },
+  "gpufe/verify/status.py": {
+   "source": "gpufe/verify/status.py",
+   "sha256": "f41ce737953fc8cd428e09172cd0894b4f367c42ea925e6ff0b68a4539012e3f"
+  },
+  "gpufe/verify/v01_reader_audit.py": {
+   "source": "gpufe/verify/v01_reader_audit.py",
+   "sha256": "0dd7f8338e12a77a626a486febad9e456d716b7bcf383a0d39cce5e68c8288f0"
+  },
+  "gpufe/verify/v02b_contact_resultant.py": {
+   "source": "gpufe/verify/v02b_contact_resultant.py",
+   "sha256": "65dc37e4a65d3f24928e5f07fcbe9eb244d615508c9990a7057f4f1b55ab48cc"
+  },
+  "gpufe/verify/v02b_febio_facts.py": {
+   "source": "gpufe/verify/v02b_febio_facts.py",
+   "sha256": "553841d0d0b2eacf597a401cc98cdcfcbe3ddbcf2a0d0b587e16f21341883b12"
+  },
+  "gpufe/verify/v02b_lane.sh": {
+   "source": "gpufe/verify/v02b_lane.sh",
+   "sha256": "70f8ca4f6fde1d489c39e90720762a6a3675f0aaebeae8c77998ce6b82d57a52"
+  },
+  "gpufe/verify/v02b_read.py": {
+   "source": "gpufe/verify/v02b_read.py",
+   "sha256": "9836b8effc6e34ed4a0c79c466df3dcde78b153cc00abd338caad15fc8a26b0d"
+  },
+  "gpufe/verify/v03_materials.py": {
+   "source": "gpufe/verify/v03_materials.py",
+   "sha256": "512b58f717660cf14834f8d66cbaea54de2ebce2a92a00925e655bbd656ae76d"
+  },
+  "gpufe/verify/v04_objectivity.py": {
+   "source": "gpufe/verify/v04_objectivity.py",
+   "sha256": "11dd038fc845e0c16b730cf439e29a8e31e2a18fef0d8ba8956b1ee3376330fd"
+  },
+  "gpufe/verify/v05_tangent.py": {
+   "source": "gpufe/verify/v05_tangent.py",
+   "sha256": "42ff545020b8597a639ec870e3c247729c0361cb74cc8237aade6c70e3976268"
+  },
+  "gpufe/verify/v05_taylor.py": {
+   "source": "gpufe/verify/v05_taylor.py",
+   "sha256": "20358bc87fdfcc8281ca66f400fed866b6fe0d8b0a9ec3d63c8454fff4685aef"
+  },
+  "gpufe/verify/v05b_stick_slip_normal.py": {
+   "source": "gpufe/verify/v05b_stick_slip_normal.py",
+   "sha256": "18a1c759d4aef875156589bb60ca516672ecd6a7c710b330de7b1e29717ec3ca"
+  },
+  "gpufe/verify/v06_floor_count.py": {
+   "source": "gpufe/verify/v06_floor_count.py",
+   "sha256": "004a1a7aaf02cb70df8d87ed0353853daba1105fde05f6972813a962e883eff7"
+  },
+  "gpufe/verify/v07_repeat.py": {
+   "source": "gpufe/verify/v07_repeat.py",
+   "sha256": "1de765be42193141ef17e92c35b46c200f68781ca13955490b6b4f3d699b10ae"
+  },
+  "gpufe/verify/v0809_contact_bench.py": {
+   "source": "gpufe/verify/v0809_contact_bench.py",
+   "sha256": "e3894769e2556b8cc3790a41589105d5b99fa9863cd74350388e65563589a38f"
+  },
+  "gpufe/verify/v11_sliding_ratio.py": {
+   "source": "gpufe/verify/v11_sliding_ratio.py",
+   "sha256": "8ecbb6cfb11f4fbedfde788463853ba0190b6116dd04e0533a97372eaa37f257"
+  },
+  "gpufe/verify/v12_stick_hold.py": {
+   "source": "gpufe/verify/v12_stick_hold.py",
+   "sha256": "e1de3ea154738e69c4999ab5f8a2b728b7884e10daaf05e025a372de68d6341f"
+  },
+  "gpufe/verify/v15_frame_energy.py": {
+   "source": "gpufe/verify/v15_frame_energy.py",
+   "sha256": "4ecaa17cbd7fbdd6ff1eaf7e1ddc0dbc8f1940733e0080d9f6937a25af7e1265"
+  },
+  "gpufe/verify/v16_anchor_rule.py": {
+   "source": "gpufe/verify/v16_anchor_rule.py",
+   "sha256": "704f8923ea734e54ab4b264aa84e04278f965cae129eb1e7ff49843da749c0fa"
+  },
+  "gpufe/verify/v16_stickmem_hold_facts.py": {
+   "source": "gpufe/verify/v16_stickmem_hold_facts.py",
+   "sha256": "0bfdf0e9d48d9ee990bf386cd5f9152e22c515acea741eb2ffd2d822ecf6a5f9"
+  },
+  "gpufe/verify/v17a_hold.py": {
+   "source": "gpufe/verify/v17a_hold.py",
+   "sha256": "4e2ce78dc6570d0ebf412b59c39973451159fd5ffbfd0360229d87a238384bf9"
+  },
+  "gpufe/verify/v17e_block_al.py": {
+   "source": "gpufe/verify/v17e_block_al.py",
+   "sha256": "f77f04bb820d0322d86895174ac5253c0172b162feacfdb8e81fc20440dfa005"
+  },
+  "gpufe/verify/v17f_block_patch.py": {
+   "source": "gpufe/verify/v17f_block_patch.py",
+   "sha256": "b47e15a45dd12d0585568764502de11b3a4ecf2455c6311daeea7a956b5c04f9"
+  },
+  "gpufe/verify/v17h_block_slip_onset.py": {
+   "source": "gpufe/verify/v17h_block_slip_onset.py",
+   "sha256": "ca73179b43806b85896fa68ede6d6e7660df1dce944371bbda5020a65e84e2c1"
+  },
+  "gpufe/verify/v19_plot.py": {
+   "source": "gpufe/verify/v19_plot.py",
+   "sha256": "7035efb79e4d27e823cb4e98c0f0096714f8d266930841ce04d383709bb6c9ee"
+  },
+  "gpufe/verify/v21_holdout_readout.py": {
+   "source": "gpufe/verify/v21_holdout_readout.py",
+   "sha256": "8acd839c820499dd92a5e8a966ac28a26dda62b422cc5fbafbec87ebfa942ac8"
+  },
+  "gpufe/verify/v21a_window_start.py": {
+   "source": "gpufe/verify/v21a_window_start.py",
+   "sha256": "fbb5e0b09ef4dc0b0595e576aca0a0f81d12ce8b52c6b0c3f2025960fcaa4291"
+  },
+  "gpufe/verify/v21c_matched_points.py": {
+   "source": "gpufe/verify/v21c_matched_points.py",
+   "sha256": "a04fc834675b9eda88891d27b4786d9545039dddf762ed61045b075e41fb2b91"
+  },
+  "gpufe/verify/v22_profile.py": {
+   "source": "gpufe/verify/v22_profile.py",
+   "sha256": "ac3dee1b6dd31ba32621730bcdce17073ac827afe8884b66964e736ee90607bf"
+  },
+  "gpufe/verify/v22_speed.py": {
+   "source": "gpufe/verify/v22_speed.py",
+   "sha256": "28ca0148a4a20233a0ba0432c0a630ff6ec65b65282d73d3ed1505a7ee76d8f5"
+  },
+  "gpufe/verify/v_ctl2x.py": {
+   "source": "gpufe/verify/v_ctl2x.py",
+   "sha256": "1a9dc066e126651121bf7855e405dceca0eed752e04f496cc46777138ba19c56"
+  },
+  "gpufe/verify/vrm_candidate.py": {
+   "source": "gpufe/verify/vrm_candidate.py",
+   "sha256": "35105e432b6b3c344a4c4ca491114f1241dc9a65eb423caec3d84187b58edafb"
+  },
+  "gpufe/verify/vrm_summary.py": {
+   "source": "gpufe/verify/vrm_summary.py",
+   "sha256": "f49a56a0c91541056e3627ad61c57c869e6ccd1b9e1cf71f8f21ae62e504280d"
+  },
+  "gpufe/xplt_write.py": {
+   "source": "gpufe/xplt_write.py",
+   "sha256": "4d5dbdb9c0149adc6098cfc48a80f92a601a33ab0b7836cc7c2d8b35491b66e6"
+  },
+  "results/gpufe_verify/gate1/gate1_report.json": {
+   "source": "results/gpufe_verify/gate1/gate1_report.json",
+   "sha256": "934cf0e86e8ef793a4433a273f1cb1f6e94c13b87f7c5fd606d541fb035ae6d2"
+  },
+  "results/gpufe_verify/gate1b/gate1b_report.json": {
+   "source": "results/gpufe_verify/gate1b/gate1b_report.json",
+   "sha256": "0398e1fc473c8c99aca359954a4e6fbfedfd73cbeb751117fd49e07bbff09a85"
+  },
+  "results/gpufe_verify/gate1c/gate1c_report.json": {
+   "source": "results/gpufe_verify/gate1c/gate1c_report.json",
+   "sha256": "053ad1829df4bfadbc6d02f13f5966aac916b0e6f1cde6c8071692a75b04cc35"
+  },
+  "results/gpufe_verify/gate1d/gate1d_report.json": {
+   "source": "results/gpufe_verify/gate1d/gate1d_report.json",
+   "sha256": "e931a6da0e2a390052b69c94b0e54d914df484ccc0e3cd390351405ff7535836"
+  },
+  "results/gpufe_verify/gate1e/gate1e_report.json": {
+   "source": "results/gpufe_verify/gate1e/gate1e_report.json",
+   "sha256": "1fc1b564a806f4ff9fa37f86662f60fbc1317b3d320fdb7caf3fae9a019e5308"
+  },
+  "results/gpufe_verify/status.json": {
+   "source": "results/gpufe_verify/status.json",
+   "sha256": "431d8d5901a13d201fffc4a1f0659f377db901e7b4ca851220607e57c8f807aa"
+  },
+  "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
+   "sha256": "4317956c61919d67b2f0966f3a6e3f7be45adc0b843c5f4b2d7a8afe71ab6195"
+  },
+  "results/gpufe_verify/v2/GPUFE_CTL2X_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_CTL2X_PREREGISTRATION.md",
+   "sha256": "8060480e4abd47757e30e40ba295acba73c086fad5038ce1fc877376a60604d6"
+  },
+  "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md",
+   "sha256": "9b58b8ecc8ced0c5058e0eac13299517f163dfb46e054a3a37c078888d6887d2"
+  },
+  "results/gpufe_verify/v2/GPUFE_STAGE1A_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_STAGE1A_PREREGISTRATION.md",
+   "sha256": "3cdac8d1a5eceae0843bbdee0ce2b743d11bc8138bedd2a7e7829a3c3e3132fe"
+  },
+  "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V11_CONCLUSION_AUDIT.md",
+   "sha256": "60f57065120086ebf2a51ed5b2ea060d17f43908f12a2274352315c3336e8aa8"
+  },
+  "results/gpufe_verify/v2/GPUFE_V11_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V11_PREREGISTRATION.md",
+   "sha256": "43607c4bfa9e030ac96216d1f6b1c47109e1f38556dcd8258fa71d2fe9f2b2a0"
+  },
+  "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V12_CONCLUSION_AUDIT.md",
+   "sha256": "a27b24fddce3e47c2d964124621f27750b1fea823fd5938202412046f376c59f"
+  },
+  "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
+   "sha256": "ce93cf6fe2179d1d012eba1564436b5f2ddd1897f273c3ae417475d5b018a5ea"
+  },
+  "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V15_CONCLUSION_AUDIT.md",
+   "sha256": "1458893ace1563b5a7536c4e321944b226479f63bdf4f573f8b934561bdd009e"
+  },
+  "results/gpufe_verify/v2/GPUFE_V15_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V15_PREREGISTRATION.md",
+   "sha256": "a965bae25d5cd62755f2bc8be4ef36e9484650f30b76fd1c4a14eb67fd095049"
+  },
+  "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md",
+   "sha256": "387a0a74f57979648a3fd94b2b39a7e621adf3c1dd0c3abd8a87343f5d63edef"
+  },
+  "results/gpufe_verify/v2/GPUFE_V16_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V16_PREREGISTRATION.md",
+   "sha256": "e8a0b751026fd7181e91c67c3e370d835e4303c8c8b68c194da21e3ef9ad503a"
+  },
+  "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V19S_CONCLUSION_AUDIT.md",
+   "sha256": "c5f47fe6b268dcd5e7de2e277858c115f70089fa6c00f009d40d3e4fc63511a3"
+  },
+  "results/gpufe_verify/v2/GPUFE_V19S_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V19S_PREREGISTRATION.md",
+   "sha256": "a076447f0afc3f2d15a6e85d741e86d41d6bb9891c2e930612bed72c42e997c1"
+  },
+  "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V19_CONCLUSION_AUDIT.md",
+   "sha256": "c3a64aebf20ad5dec7aa898b0407612e56e1f8aebcdbe458f43d4f325f04947b"
+  },
+  "results/gpufe_verify/v2/GPUFE_V19_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V19_PREREGISTRATION.md",
+   "sha256": "ed68bbf0faf363cdd4331aeeee41c4bf3feca3a1bab8df096bb2c32886e89593"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md",
+   "sha256": "43ceeb6e0efc1dadf5cc4453d92682c1ac39f4efd995d80ff035896cefbf22b6"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21A_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21A_PREREGISTRATION.md",
+   "sha256": "d784ee3df5196ad091f9aa602d1380f4c9b68086e9c211550b5e3ec761698368"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21C_CONCLUSION_AUDIT.md",
+   "sha256": "205199cd013e18dd48b6ee98d0c874411528cf3f32990a2d52e18284917d0c27"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21C_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21C_PREREGISTRATION.md",
+   "sha256": "b1ec8cb256cc82617c3770041e2bb27287b03c46184080a3eb8ea5579adc1269"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21D_CONCLUSION_AUDIT.md",
+   "sha256": "d7a45fabdb8dfcc3a633a0021aad87e5a593301944cbca8e92626f685d19dfdb"
+  },
+  "results/gpufe_verify/v2/GPUFE_V21D_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V21D_PREREGISTRATION.md",
+   "sha256": "779481d48d807d8448dd87dc0f27e4d2567aa4d94d83ecbf8740dc6f8fc2bb3b"
+  },
+  "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V22_CONCLUSION_AUDIT.md",
+   "sha256": "c41161db158ee0cc6ac0be36f14a2071c1040b355ddcce142e2ab32493bcef29"
+  },
+  "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md",
+   "sha256": "998c0e27b4d812f5d63b04b9c3f7d07a10f4ff4ef5246275dc1d1ebd77410eae"
+  },
+  "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md",
+   "sha256": "61b2ec21280b977258244e6b5b0cec78153495286d6552f8284ab54ce9810a4b"
+  },
+  "results/gpufe_verify/v2/GPUFE_V2B2_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V2B2_PREREGISTRATION.md",
+   "sha256": "d56f6d4ea073a57a54c5af5c8025cb4eaf58e3c46b37aa8e31dbf8db60daf313"
+  },
+  "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V2B_CONCLUSION_AUDIT.md",
+   "sha256": "422dc96c7c938c007c4e901d9483b2dea7f2e1a200649377a059f820789c7e9a"
+  },
+  "results/gpufe_verify/v2/GPUFE_V2B_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V2B_PREREGISTRATION.md",
+   "sha256": "b80d3cf599ca2d1dd6e0a9101e231f22fc4e852427667413d88081bc5bfc57c0"
+  },
+  "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V3_CONCLUSION_AUDIT.md",
+   "sha256": "b8d16547aff39d557ef507833fe423e78b8f3da9a7351a8cb2041542a7d0e2e8"
+  },
+  "results/gpufe_verify/v2/GPUFE_V3_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V3_PREREGISTRATION.md",
+   "sha256": "eecb479167d7aaf84bf4b761da9626c43e615718352824ead35445b11274e132"
+  },
+  "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V7_CONCLUSION_AUDIT.md",
+   "sha256": "a793fe6895d1b86d5fc778d15c4cff295c0696d3ccf7aa56317719b4723f99e4"
+  },
+  "results/gpufe_verify/v2/GPUFE_V7_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V7_PREREGISTRATION.md",
+   "sha256": "8ca0993308889d40a08a06ac6b2e8d7c2a3ff0e7064fad6b18b6b1df075bb952"
+  },
+  "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
+   "sha256": "d590928edf0285a2d7696a397fac63ce452dd291b0751d8bfdef0c4a7b2348a1"
+  },
+  "results/gpufe_verify/v2/GPUFE_V8V9_PREREGISTRATION.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V8V9_PREREGISTRATION.md",
+   "sha256": "32f72ab175034ac537d4ae6ec9153b2a8fd0fbf3029673f50c3c09d48b936375"
+  },
+  "results/gpufe_verify/v2/v11_reg_a.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_a.json",
+   "sha256": "517484b3f2749bc1477705cfa2ce4b248f8ab39942c0a0302ffb4eb7ed0341f9"
+  },
+  "results/gpufe_verify/v2/v11_reg_b.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_b.json",
+   "sha256": "3c92b8a27e4f6a7553df7e3187740c2f936f8548fcee19a451f646787cd82a7b"
+  },
+  "results/gpufe_verify/v2/v11_reg_c.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_c.json",
+   "sha256": "2752b2025bbce5d4b744cb506fa2f243689f6027b32e17aa5e9f9356fb527c1b"
+  },
+  "results/gpufe_verify/v2/v11_reg_d.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_d.json",
+   "sha256": "8cd9823b5835996f40aa3832bf7bdac1420f1f6d5fb1ad3cc24aab1b6234bb18"
+  },
+  "results/gpufe_verify/v2/v11_reg_e.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_e.json",
+   "sha256": "c2b11d49ecbff8020f3744e657bde44c08dae7665330161e33ef49bf45053a39"
+  },
+  "results/gpufe_verify/v2/v11_reg_f.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_f.json",
+   "sha256": "85ab783a649792e8f99b849aa7d68ff16402d58a1c275be30a7e8740289ec816"
+  },
+  "results/gpufe_verify/v2/v11_reg_g.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_g.json",
+   "sha256": "a577f6a79bc5eb7fd64da72110ffabaa58320cf6e0fb0f3124ff417f24f015af"
+  },
+  "results/gpufe_verify/v2/v11_reg_h.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_h.json",
+   "sha256": "f818ab5d768d769443f35db6cb7e9e3e87078c14cdb52ab974c925070ee4f8ac"
+  },
+  "results/gpufe_verify/v2/v11_reg_readout.json": {
+   "source": "results/gpufe_verify/v2/v11_reg_readout.json",
+   "sha256": "669fda0d25c2af5d13645676a751072a42552caa7d3ead5b7a3b7131a86f974c"
+  },
+  "results/gpufe_verify/v2/v12_reg_E10_r05.json": {
+   "source": "results/gpufe_verify/v2/v12_reg_E10_r05.json",
+   "sha256": "3217c314e11a97d759470cbe83d40bdc3023eeb2c71e28a86ca180c86a797a3c"
+  },
+  "results/gpufe_verify/v2/v12_reg_E10_r09.json": {
+   "source": "results/gpufe_verify/v2/v12_reg_E10_r09.json",
+   "sha256": "422268c20eb82b4245a56ff531ea1779352c568c57301babe4f5207157653e35"
+  },
+  "results/gpufe_verify/v2/v12_reg_E650_r05.json": {
+   "source": "results/gpufe_verify/v2/v12_reg_E650_r05.json",
+   "sha256": "88d96f2e6e083673a9fcd10eadf7fab7e0f707c3da9a5cabe1a80240a107efac"
+  },
+  "results/gpufe_verify/v2/v12_reg_E650_r09.json": {
+   "source": "results/gpufe_verify/v2/v12_reg_E650_r09.json",
+   "sha256": "68f1c7803b5805824778f33e7fe600ca043b4b06c253a089984a86df301dfd76"
+  },
+  "results/gpufe_verify/v2/v12_reg_readout.json": {
+   "source": "results/gpufe_verify/v2/v12_reg_readout.json",
+   "sha256": "496c4a87ff51c7b724355e7962d2d572317db7615adf8201f13e64131e008b78"
+  },
+  "results/gpufe_verify/v2/v15_reg_E10_r05.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_E10_r05.json",
+   "sha256": "d4303a3849cbb33fb6bcf25535dfcdfdef5f684855bdc3a8d86ca3cc0b92b1e4"
+  },
+  "results/gpufe_verify/v2/v15_reg_E10_r09.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_E10_r09.json",
+   "sha256": "297855e7c10c4fc67174064d2ce18745582caf6759d22b7b8bd6daa4452c8338"
+  },
+  "results/gpufe_verify/v2/v15_reg_E650_r05.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_E650_r05.json",
+   "sha256": "1eff86eea22bf33a6b7e3691ee24f72997ee9ffbaeccbd8147e419c010c96a55"
+  },
+  "results/gpufe_verify/v2/v15_reg_E650_r09.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_E650_r09.json",
+   "sha256": "984252600c9af56f05af409ecf6960ca8550149d9aef50acbd101cbb72e5e9c6"
+  },
+  "results/gpufe_verify/v2/v15_reg_readout.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_readout.json",
+   "sha256": "242d65b90f91c79cdcc1d9c802fc4aad0cb8534001adf9c641017ef1a2792ebf"
+  },
+  "results/gpufe_verify/v2/v15_reg_s02.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_s02.json",
+   "sha256": "bebe0fb86bac0e1255fd4551ac7bcae781c545a8057f675f63bcdd6c92c4acd1"
+  },
+  "results/gpufe_verify/v2/v15_reg_s035.json": {
+   "source": "results/gpufe_verify/v2/v15_reg_s035.json",
+   "sha256": "135ca8dcd981a70b53047c5b8aa48b4d2eff77061bed1192e3b19be48ffb9645"
+  },
+  "results/gpufe_verify/v2/v16_reg_a.json": {
+   "source": "results/gpufe_verify/v2/v16_reg_a.json",
+   "sha256": "0e910f9bb70a2d0261302039e94d881fcbe9c63d58894555408de768eb433ff7"
+  },
+  "results/gpufe_verify/v2/v16_reg_b.json": {
+   "source": "results/gpufe_verify/v2/v16_reg_b.json",
+   "sha256": "73a5535c7345fad415390012f9c1bf301cb8f26c1eba3c98740eae413e280fd4"
+  },
+  "results/gpufe_verify/v2/v16_reg_f.json": {
+   "source": "results/gpufe_verify/v2/v16_reg_f.json",
+   "sha256": "bf7ac1fdf17b00b1ed9ed2033888f5fb4e57cd07f510bdbae170c1b6725a698d"
+  },
+  "results/gpufe_verify/v2/v16_reg_readout.json": {
+   "source": "results/gpufe_verify/v2/v16_reg_readout.json",
+   "sha256": "e613609fbfe0d8de2b8b49520da23cc9e6feb5a730f095cf55120239e11e8390"
+  }
+ },
+ "changes_on_export": [
+  {
+   "file": "gpufe/gate1_patch.py",
+   "why": "the ligament load curve is study data: the case is skipped when the model is absent"
+  },
+  {
+   "file": "gpufe/gate1_patch.py",
+   "why": "same"
+  },
+  {
+   "file": "gpufe/paths.py",
+   "why": "no absolute server paths: FEBio binary and library path from config.json or the environment"
+  },
+  {
+   "file": "gpufe/solver.py",
+   "why": "FEBio finding not yet released (auto-penalty modulus): explanation removed, code unchanged"
+  },
+  {
+   "file": "gpufe/verify/prov.py",
+   "why": "the study models are private: their location comes from GPUFE_STUDY_ROOT"
+  },
+  {
+   "file": "gpufe/verify/regrun.sh",
+   "why": "no file of another work line in the public copy"
+  },
+  {
+   "file": "gpufe/verify/regrun.sh",
+   "why": "the load-check tool of the original server is not part of this repository; PREFLIGHT_CMD plugs in your own"
+  },
+  {
+   "file": "gpufe/verify/regrun.sh",
+   "why": "interpreter from $PYTHON"
+  },
+  {
+   "file": "gpufe/verify/status.py",
+   "why": "records of the V20 item are withheld; the check names them instead of failing"
+  },
+  {
+   "file": "gpufe/verify/status.py",
+   "why": "same"
+  },
+  {
+   "file": "gpufe/verify/v12_stick_hold.py",
+   "why": "path of the block deck / wording: os.path.join(ROOT, 'work/agents/verifier"
+  },
+  {
+   "file": "gpufe/verify/v12_stick_hold.py",
+   "why": "path of the block deck / wording: work/agents/verifier/v07_stick_creep.py"
+  },
+  {
+   "file": "gpufe/verify/v12_stick_hold.py",
+   "why": "path of the block deck / wording: the verifier's block deck"
+  },
+  {
+   "file": "gpufe/verify/v16_anchor_rule.py",
+   "why": "FEBio build with the stick-memory patch (GPU-FEBio-Converger) from FEBIO_STICKMEM_BIN"
+  },
+  {
+   "file": "gpufe/verify/v16_stickmem_hold_facts.py",
+   "why": "same"
+  },
+  {
+   "file": "gpufe/verify/v17e_block_al.py",
+   "why": "path of the block deck / wording: os.path.join(ROOT, 'work/agents/verifier"
+  },
+  {
+   "file": "gpufe/verify/v17f_block_patch.py",
+   "why": "path of the block deck / wording: os.path.join(ROOT, 'work/agents/verifier"
+  },
+  {
+   "file": "gpufe/verify/v17h_block_slip_onset.py",
+   "why": "path of the block deck / wording: os.path.join(ROOT, 'work/agents/verifier"
+  },
+  {
+   "file": "gpufe/verify/v17h_block_slip_onset.py",
+   "why": "path of the block deck / wording: the verifier's block deck"
+  },
+  {
+   "file": "docs/GPUFE_VERIFICATION_PLAN.md",
+   "why": "internal tool name removed"
+  },
+  {
+   "file": "docs/GPUFE_VERIFICATION_PLAN.md",
+   "why": "internal tool name removed"
+  },
+  {
+   "file": "results/gpufe_verify/status.json",
+   "why": "withheld_records added, note reworded"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "neutral title"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "no user-site library preload (machine-specific)"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "same"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "new location gpufe/verify/"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "run output under results/"
+  },
+  {
+   "file": "work/agents/verifier/v07_stick_creep.py",
+   "why": "new location"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
+   "why": "path of the block deck / wording: work/agents/verifier/v07_stick_creep.py"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V12_PREREGISTRATION.md",
+   "why": "path of the block deck / wording: 驗證者角色的方塊算例"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V21A_CONCLUSION_AUDIT.md",
+   "why": "absolute server paths rewritten as relative paths"
+  }
+ ],
+ "withheld": {
+  "gpufe/verify/v17g_hold_restart.py": "being changed by another work line",
+  "gpufe/verify/v20_autopen_check.py": "FEBio finding not yet released (auto-penalty modulus)",
+  "gpufe/verify/v20_dev_table.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20_febio_restart_tie.py": "FEBio finding not yet released (restart of tied contact)",
+  "gpufe/verify/v20_joint_toy.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20_read.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20_ref_spread.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20_window.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_febio_e04.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_lane.sh": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_laws_on_febio.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_read.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_ref_check.py": "V20 item: rests on FEBio findings not yet released",
+  "gpufe/verify/v20b_traj.py": "V20 item: rests on FEBio findings not yet released",
+  "results/gpufe_verify/v2/GPUFE_V20B_CONCLUSION_AUDIT.md": "V20 item: rests on FEBio findings not yet released",
+  "results/gpufe_verify/v2/GPUFE_V20B_PREREGISTRATION.md": "V20 item: rests on FEBio findings not yet released",
+  "results/gpufe_verify/v2/GPUFE_V20_CONCLUSION_AUDIT.md": "V20 item: rests on FEBio findings not yet released",
+  "results/gpufe_verify/v2/GPUFE_V20_PREREGISTRATION.md": "V20 item: rests on FEBio findings not yet released"
+ },
+ "problems": []
+}

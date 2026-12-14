@@ -1,0 +1,196 @@
+{
+ "gpufe/gate1_patch.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/gate1b_equilibrium.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/gate1c_friction.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/gate1d_stick_memory.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/gate1e_dynamic.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/gate2_fsu.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "SNAP",
+   "snapshot/"
+  ],
+  "febio": false
+ },
+ "gpufe/verify/v01_reader_audit.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "AL"
+  ],
+  "febio": false
+ },
+ "gpufe/verify/v02b_contact_resultant.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v02b_febio_facts.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v02b_read.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v03_materials.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v04_objectivity.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v05_tangent.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v05_taylor.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v05b_stick_slip_normal.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06_floor_count.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v07_repeat.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v0809_contact_bench.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v11_sliding_ratio.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v12_stick_hold.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v15_frame_energy.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v16_anchor_rule.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "OLD"
+  ],
+  "febio": true
+ },
+ "gpufe/verify/v16_stickmem_hold_facts.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "OLD"
+  ],
+  "febio": true
+ },
+ "gpufe/verify/v17a_hold.py": {
+  "missing_modules": [
+   "e04_dislocation"
+  ],
+  "study_refs": [
+   "AL"
+  ],
+  "febio": false
+ },
+ "gpufe/verify/v17e_block_al.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
+ "gpufe/verify/v17f_block_patch.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "OLD"
+  ],
+  "febio": true
+ },
+ "gpufe/verify/v17h_block_slip_onset.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "OLD"
+  ],
+  "febio": true
+ },
+ "gpufe/verify/v19_plot.py": {
+  "missing_modules": [
+   "e03_mu_req",
+   "e04_dislocation",
+   "e05_compression",
+   "e07_interface_shear"
+  ],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v21_holdout_readout.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v21a_window_start.py": {
+  "missing_modules": [],
+  "study_refs": [
+   "AL"
+  ],
+  "febio": false
+ },
+ "gpufe/verify/v21c_matched_points.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v22_profile.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v22_speed.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v_ctl2x.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ }
+}

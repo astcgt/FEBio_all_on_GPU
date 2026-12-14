@@ -1,0 +1,24 @@
+#!/bin/bash
+# Wrapper for ONE registered run of a gpufe verification script. It refuses to start unless the pre-registration is committed and the
+# gpufe/ tree equals HEAD (apart from files listed in REGRUN_FOREIGN, default gpufe/verify/v17g_hold_restart.py: changed by another work
+# line), runs the preflight load check on the script, records the code state before and after, and leaves a log and a .done marker.
+# A name that already has a start record is refused: one run per registered name.
+# usage: regrun.sh <registration.md> <run name> <script.py> [arguments ...]      (GPU: export CUDA_VISIBLE_DEVICES before the call)
+# files: results/gpufe_verify/v2/logs/<run name>.{before,after}.txt, .log, .done (exit code inside)
+set -u
+ROOT=$(cd "$(dirname "$0")/../.." && pwd); cd "$ROOT/gpufe/verify" || exit 2
+REG=$1; NAME=$2; SCRIPT=$3; shift 3
+LOG=$ROOT/results/gpufe_verify/v2/logs; mkdir -p "$LOG"; FOREIGN=${REGRUN_FOREIGN:-}
+state() { date '+%F %T'; git -C "$ROOT" rev-parse --short HEAD; git -C "$ROOT" status --short gpufe; }
+[ -f "$ROOT/$REG" ] || { echo "REFUSED: no registration file $REG"; exit 3; }
+[ -n "$(git -C "$ROOT" log --oneline -1 -- "$REG")" ] && [ -z "$(git -C "$ROOT" status --short -- "$REG")" ] || { echo "REFUSED: registration $REG is not committed"; exit 3; }
+DIRTY=$(git -C "$ROOT" status --short gpufe | awk '{print $2}' | grep -vxF "$FOREIGN")
+[ -z "$DIRTY" ] || { echo "REFUSED: gpufe/ differs from HEAD: $DIRTY"; exit 3; }
+[ -e "$LOG/$NAME.before.txt" ] && { echo "REFUSED: $NAME was started before (one run per registered name)"; exit 3; }
+if [ -n "${PREFLIGHT_CMD:-}" ]; then                                   # optional load check of the script before the run
+  $PREFLIGHT_CMD "$SCRIPT" > "$LOG/$NAME.preflight.txt" 2>&1 || { echo "REFUSED: $PREFLIGHT_CMD $SCRIPT failed, see $LOG/$NAME.preflight.txt"; exit 3; }
+else echo "no PREFLIGHT_CMD set: load check skipped" > "$LOG/$NAME.preflight.txt"; fi
+{ state; echo "registration $REG"; echo "command: $SCRIPT $*"; echo "CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-unset} OMP_NUM_THREADS=${OMP_NUM_THREADS:-unset}"; } > "$LOG/$NAME.before.txt"
+${PYTHON:-python3} "$SCRIPT" "$@" > "$LOG/$NAME.log" 2>&1; RC=$?
+state > "$LOG/$NAME.after.txt"; echo "exit $RC $(date '+%F %T')" > "$LOG/$NAME.done"
+tail -n 3 "$LOG/$NAME.log"; echo "regrun $NAME exit $RC"; exit $RC
