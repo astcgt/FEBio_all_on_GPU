@@ -1,5 +1,5 @@
 {
- "source_commit": "7485d1d",
+ "source_commit": "85af605",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,7 +7,7 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "06cbf50d8b50c6b60d5c51c9e4adcb9373be7d0346915ae65052cfd1f0912a9f"
+   "sha256": "7fc7beac321dc185d7c0318f4052909d58147163376fa62e6c34af300bf65c02"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
@@ -55,7 +55,7 @@
   },
   "gpufe/newton.py": {
    "source": "gpufe/newton.py",
-   "sha256": "c63ee4bc89244f490159d2bcec32ec3e925346b681d687120328f220100d5e97"
+   "sha256": "cea048f5280fc3900b78982eb966d12d599c25fbd53abfa91b93c04005c6ecd5"
   },
   "gpufe/paths.py": {
    "source": "gpufe/paths.py",
@@ -327,7 +327,7 @@
   },
   "results/gpufe_verify/status.json": {
    "source": "results/gpufe_verify/status.json",
-   "sha256": "34338879e5f9c777122641d806d4a0f5aa2bf478cf8c6643c24ff5d8df306f86"
+   "sha256": "e3578310330a0eca4396ff22a15fe7a789415d57417ff50e955ec4dc962b61a7"
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
@@ -435,7 +435,7 @@
   },
   "results/gpufe_verify/v2/GPUFE_V2A_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2A_CONCLUSION_AUDIT.md",
-   "sha256": "d4cfe3627453cc33b75f8b3c3d5f7a6bab70d45f7c0dc194451f96f513229d1b"
+   "sha256": "61f968adf99f827a6c516204d76d4d4301c652050e48c71000fd443e278a4ca0"
   },
   "results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md",
