@@ -39,6 +39,41 @@
   ],
   "febio": false
  },
+ "gpufe/verify/v01b_echo_check.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v01c_auto_penalty_error.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v01d_stage_switch.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v01e_step_load_error.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v01f_mesh_plot.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v02a_read.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v02a_state_forces.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
  "gpufe/verify/v02b_contact_resultant.py": {
   "missing_modules": [],
   "study_refs": [],
@@ -79,7 +114,67 @@
   "study_refs": [],
   "febio": false
  },
+ "gpufe/verify/v05c_taylor_normals.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v05d_tangent_ad.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v05e_tangent_gate.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
  "gpufe/verify/v06_floor_count.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06_fref_prod.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06_gate_measure.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06_ladder.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06c_cycle_unit.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06d_release_separation.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06e_stall_probe.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06f_anchor_probe.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06g_anchor_law_hook.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06h_anchor_equal.py": {
   "missing_modules": [],
   "study_refs": [],
   "febio": false
@@ -104,6 +199,11 @@
   "study_refs": [],
   "febio": true
  },
+ "gpufe/verify/v12b_law_flat.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": true
+ },
  "gpufe/verify/v15_frame_energy.py": {
   "missing_modules": [],
   "study_refs": [],
@@ -122,6 +222,11 @@
    "OLD"
   ],
   "febio": true
+ },
+ "gpufe/verify/v16b_law_flat.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
  },
  "gpufe/verify/v17a_hold.py": {
   "missing_modules": [

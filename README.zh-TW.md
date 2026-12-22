@@ -14,15 +14,15 @@
 
 ## 狀態：研究用程式，驗證進行中
 
-23 個編號裡 7 個全過（V3、V4、V7、V11、V15、V19、V22），另有子項 V5b 通過；V2、V8、V9、V12、V16、V20、V21 有不通過的部分；V7：只有打開 deterministic 選項才通過（預設關；要互相比較的計算一律打開）；預設設定下兩次計算差 1.2e-4 與 0.003 mm，不通過；V15：計畫寫耗散 ≥ 0；註冊容許到外功的 −1 %，量到 −0.45 %，事後開發查明是測試程式記帳起點造成的（兩個面剛貼著時圓角懲罰已有 3.2 N 接觸力；起點改對後最低 −0.0001 %）；增量數 160 是看開發結果選的；計算途中整對接觸剛體轉動沒有考；V19：第一次註冊判定是不通過（開與不開輸出各算一次的比較 2 個都沒過）；第二次註冊改量「每次輸出前後狀態逐位元相同」（580 筆全過），依該註冊寫死的規則升為通過。
+23 個編號裡 8 個全過（V1、V3、V4、V7、V11、V15、V19、V22），另有子項 V5b 通過；V2、V8、V9、V12、V16、V20、V21 有不通過的部分；V1：帶著計畫負責人書面接受的缺口通過：計畫寫曲線對 FEBio，但 FEBio 沒有輸出曲線點；節點組與表面沒有比；平滑型曲線的內插沒有在這裡考；V7：只有打開 deterministic 選項才通過（預設關；要互相比較的計算一律打開）；預設設定下兩次計算差 1.2e-4 與 0.003 mm，不通過；V15：計畫寫耗散 ≥ 0；註冊容許到外功的 −1 %，量到 −0.45 %，事後開發查明是測試程式記帳起點造成的（兩個面剛貼著時圓角懲罰已有 3.2 N 接觸力；起點改對後最低 −0.0001 %）；增量數 160 是看開發結果選的；計算途中整對接觸剛體轉動沒有考；V19：第一次註冊判定是不通過（開與不開輸出各算一次的比較 2 個都沒過）；第二次註冊改量「每次輸出前後狀態逐位元相同」（580 筆全過），依該註冊寫死的規則升為通過。
 
-未通過或未完成：V1 DEV, V2 FAILED_PART, V5 DEV, V6 OPEN, V8 FAILED, V9 FAILED_PART, V10 OPEN, V12 FAILED_PART, V13 OPEN, V14 OPEN, V16 FAILED_PART, V17 NOT_GPUFE, V18 OPEN, V20 FAILED_PART, V21 FAILED_PART, V23 OPEN。（FAILED_PART：有註冊的部分沒通過。OPEN：還沒開始。DEV：開發中。NOT_GPUFE：這一項是關於 FEBio，不是關於 gpufe。）
+未通過或未完成：V2 FAILED_PART, V5 DEV, V6 OPEN, V8 FAILED, V9 FAILED_PART, V10 OPEN, V12 FAILED_PART, V13 OPEN, V14 OPEN, V16 FAILED_PART, V17 NOT_GPUFE, V18 OPEN, V20 FAILED_PART, V21 FAILED_PART, V23 OPEN。（FAILED_PART：有註冊的部分沒通過。OPEN：還沒開始。DEV：開發中。NOT_GPUFE：這一項是關於 FEBio，不是關於 gpufe。）
 
 在我們自己研究裡的限制：R04 照舊：gpufe 的結果不用來排名設計，也不用來給判定；GPUFE 能力標籤暫停。白話說：驗證計畫通過之前，gpufe 的結果只用於開發與交叉檢查。
 每一項的表格與每份結論稽核的連結在 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md)；
 驗證計畫（含每一項的通過規則）在 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md)。
 這些紀錄原本用繁體中文寫；每份 Markdown 紀錄前面是完整的英文翻譯，後面是中文原文。
-上面的狀態句是匯出時（來源 commit 159f983）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
+上面的狀態句是匯出時（來源 commit c4da3f7）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
 自動產生的，不是手打的。
 
 ## 求解器做什麼

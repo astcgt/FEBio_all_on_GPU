@@ -3,12 +3,17 @@
  "restriction": "R04 stays: gpufe results are not used to rank a design or to give a verdict; label GPUFE suspended",
  "items": {
   "V1": {
-   "status": "DEV"
+   "status": "PASSED",
+   "note": "registered parts: tag audit registered 2026-12-22 (GPUFE_V1D): 121 decks, 0 defects, 0 unknown entries; echo check registered 2026-12-22 (GPUFE_V1B): 110 hold-out run folders, 113584 values, 0 defects, four planted defects found; mesh against the FEBio plot file (GPUFE_V1D): 110 run folders, 28080474 coordinates equal bit for bit in single precision, 14952266 elements and 7150 springs with the same nodes, four planted defects found; stage switch (GPUFE_V1D): 27 hold-out decks, 12610 increments, 611300 comparisons of the state gpufe has switched on against the state built from the XML by the test (rigid modes and force targets, node fixes, penalty factor, friction coefficient, ties, prestrain, tolerances, joints), 0 differences, every planted error that applies was found; three unsupported forms now raise an error instead of running silently (auto penalty without an owning element, surface load inside a step of a multi-step deck, rigid degree of freedom fixed after it moved; deterministic tests passed; with the three errors in place the stage-switch check ran the 27 decks of GPUFE_V1D again with 0 differences and no error; other decks were not probed). Found by the echo check: FEBio sets knmult = 1 on a sliding contact with friction whatever the input holds (102 values in 51 friction folders), and uses it in the slip direction; gpufe has no such term (a candidate cause, not tested, for differences against FEBio with friction). The registered rule kept the item at DEV until the PI answered, because: the plan names load curves against FEBio; no FEBio output lists curve points, and node sets and surfaces were not compared; the three error paths are solver changes outside the plan. The PI accepted the gap and kept the three error paths (the general answer of the PI of 2026-12-22 (\"all as recommended\"), platform pending item 75, option A); the status was raised on that answer, not by a registered verdict. Not checked: the prestrain gradient F0 against FEBio (not in the echo), smooth load curves, the tangent's on / off switches",
+   "audit": "results/gpufe_verify/v2/GPUFE_V1D_CONCLUSION_AUDIT.md",
+   "caveat": "passed with a gap accepted in writing by the project lead: the plan names load curves against FEBio, but no FEBio output lists curve points; node sets and surfaces were not compared; the interpolation of smooth curves was not tested here",
+   "caveat_zh": "帶著計畫負責人書面接受的缺口通過：計畫寫曲線對 FEBio，但 FEBio 沒有輸出曲線點；節點組與表面沒有比；平滑型曲線的內插沒有在這裡考"
   },
   "V2": {
    "status": "FAILED_PART",
    "audit": "results/gpufe_verify/v2/GPUFE_V2B2_CONCLUSION_AUDIT.md",
-   "note": "V2a not started. V2b registered twice 2026-12-14: first not computable (16 of 48 units judged; designs chosen by file existence, most FEBio windows stopped early); second on 4 designs chosen from FEBio-only facts (12 fixed units, 131 states, sliding force 5.6-92.7 N): the node rule (contact_points=\"nodes\", the default point rule; run with the FEBio penalty rule and rounding 1e-5 mm, both non-default) not passed (max e_F 0.87, 11 of 12 units above 0.05); the integration-point laws (options, off by default, frictionless only) within 0.05 (master normal max 0.019, slave normal max 0.011). Tied interfaces and facet joints not tested (no force in the FEBio plot file). PI pending item 61"
+   "note": "V2a not started. V2b registered twice 2026-12-14: first not computable (16 of 48 units judged; designs chosen by file existence, most FEBio windows stopped early); second on 4 designs chosen from FEBio-only facts (12 fixed units, 131 states, sliding force 5.6-92.7 N): the node rule (contact_points=\"nodes\", the default point rule; run with the FEBio penalty rule and rounding 1e-5 mm, both non-default) not passed (max e_F 0.87, 11 of 12 units above 0.05); the integration-point laws (options, off by default, frictionless only) within 0.05 (master normal max 0.019, slave normal max 0.011). Tied interfaces and facet joints not tested (no force in the FEBio plot file). PI pending item 61",
+   "accepted": "V2b only (the node algorithm differs from FEBio in the contact resultant; the default stays the node algorithm): the general answer of the PI of 2026-12-22 (\"all as recommended\"), platform pending item 61, option A. V2a is not covered and is still to do"
   },
   "V3": {
    "status": "PASSED",
@@ -19,10 +24,12 @@
    "audit": "results/gpufe_verify/v2/GPUFE_STAGE1A_CONCLUSION_AUDIT.md"
   },
   "V5": {
-   "status": "DEV"
+   "status": "DEV",
+   "note": "registered twice 2026-12-22, no verdict that moves the status. First (GPUFE_V5, Taylor remainder with the vertex normals held, switching pairs left out, seeds 11-13): undetermined; 7 of 8 states pass (judged orders 1.996-2.004), the dynamic load-window state of a production friction model (p079) is not resolved on 2 of 3 seeds (orders 1.81-1.94 and still rising at the round-off floor). Second (GPUFE_V5D, step-free: K v against the forward-mode derivative of the residual, seeds 21-23): VOID by its own method gate (the reading of the symmetrised small deck was to fall in 1e-3..1e-2 and reads 1.03e-2 on the worst seed). Observed in the void registration, not a registered pass: with the vertex normals held, |K v + J v| / |K v| <= 5.8e-16 on 9 states (whole-model denominator) and the contact part <= 5.8e-14 on friction models, 3.7e-12 on the tied model (contact denominator). Two deliberate approximations of the tangent, both measured: (1) master vertex normals constant: as shipped the Taylor order is 1; size 1.3e-6..1.5e-3 of |K v| on models with friction contact (whole-model denominator; 3e-9..2e-8 on the tied model, where 2 frictionless nodes touch), 2.8e-5..5.5e-3 of the contact part; (2) where no friction is active and matrix is not 'general', the frictionless contact tangent is symmetrised: order 1, size 1.4e-3 on the frictionless-only sub-test of the tied production model p005 (1.8e-6 with the whole-model denominator). The tied production decks run with (2) by default. Whether stated approximations satisfy the item, whether the step-free criterion may replace the Taylor order, and what to do with the void registration: platform pending item 73 Third registration 2026-12-22/23 (GPUFE_V5E; PI answer to item 73: new registration, pass with caveat after it passes, step-free criterion allowed beside the Taylor order, no default change): instrument checks built into the program as a gate, passed; 8 of 9 states within 1e-8 (largest 5.7e-16; stick, slip, frictionless and three dynamic friction states covered; designs p105, p110, p117, p125 not probed before); the ninth state, tied design p011, was not reached because gpufe with shipped settings diverges at t 3.35 of that deck (cause not investigated); verdict by the registered rule: not computable; the item stays DEV. Fourth registration 2026-12-23 (GPUFE_V5F, the tied class only, opened without a separate PI decision, under the general instruction \"work to completion\"; flagged for the PI): none of the three listed tied designs (p009, p018, p021) reached the probe time, gpufe with shipped settings diverges at t 3.50 to 3.55; verdict not computable. With p011 that is 4 of 4 newly tried tied designs that do not run; p007, which ran on the morning of 2026-12-22, still runs on the present code (development check, 5.6e-16), so this is not a change of 2026-12-22. The tangent of the tied contact has no registered measurement; Development runs on p011 (no verdict): three configurations stop at t 3.30 to 3.375, and in each the last accepted increment was accepted by the displacement and energy ratios with a residual of 7e6 to 8.6e6 N (the deck sets rtol = 0, so the stop rule has no residual test): the stop rule accepted a diverged state. This joins the open item V6."
   },
   "V6": {
-   "status": "OPEN"
+   "status": "OPEN",
+   "note": "development 2026-12-22, no registration, no verdict; design p014 unless named. Three stop rules measured. Shipped (accept at residual <= 0.05 N, or by the deck's ratio tests): gates 1b and 1e fail, production decks finish. C (floor off, deck tolerances, option cycle_accept = 3.1e-5 mm on): gates 1b-1e pass with each gate deck's own tolerances; extension decks of p014, p026, p038, p079 finish (5 two-state patterns in all, amplitude 3.8e-6 to 8.3e-6 mm, all in the release step); but the ratio tests accept residuals of 0.1 to 2.4 N in dynamic steps, the moment balance reads 1.35e-3 against 1e-3 at 1 of 30 window increments, and against the level with tolerances / 10 the slip differs by 2.5 times the 0.1 % bound in the load window (same 30 increments at every level). In the release step the two levels did not use the same increments (0.01 at deck tolerances; 0.005 at / 10 after one cut at t 2.015, never regrown), so one more run, C on the increments of the / 10 run, separated the two effects: tolerance effect at equal increments at least 1.4 times the bound (4.3e-5 mm at t 2.935, 187 shared times); increment effect at deck tolerances at least 11 times the bound (3.5e-4 mm at t 2.93). Both are lower limits: each is largest at the last compared time, the run on the fine increments stopped at t 2.935 (the read-out was planned up to t 2.94), and the rest of the step was not measured (two runs on the same increments differ by 6.2e-6 mm; report v06d_release_separation_dev_p014.json). D (C with dtol 1e-4, etol 1e-3): gates pass as one fixed setting; in the window it agrees with the / 100 level (0.40 of the bound), balance 3.9e-4, 13 % more iterations; but the full run stops in the release step at t 2.945 (60 iterations, residual 0.027 N, not a two-state pattern, after 6 cuts). C on the 0.005 increments stops in the same way at t 2.935 (60 iterations, residual 0.033 N, not a two-state pattern, after 6 cuts), while the runs of C on 0.01 increments finish (p014 twice, p026, p038, p079; none of the five had a cut in the release step, and one cut would put a run on the 0.005 increments). Both stall residuals (0.027 and 0.033 N) are below the shipped 0.05 N floor, which may be why the shipped rule finishes (inferred, not tested). So the stall was seen with the 0.005 increments at both tolerance levels and not with 0.01 increments (inferred from these runs of one design; the mechanism was not investigated), and the slip in the release step is not converged in the increment size (the increment ladder is item V8). An increment grows back only after an increment of 6 iterations or fewer without a cut, which these steps never give, so one cut halves the rest of a step. So no single stop rule passes with the present solver: the static release step is the obstacle. Deterministic runs (needed for registered comparisons) do not fit on GPU 0 while another account holds 20 GB there. Choice of the way forward: platform pending item 2026-12-23 (development, design p014, no registration, no verdict): the cause of the stall in the release step was found. At each increment start the anchors of the re-anchored friction nodes were placed with the facet normal, while the force law uses the interpolated vertex normal (1.3 to 9 degrees apart on the cage surface). The stick trial then starts at 7 to 8 times the friction limit (median), and every increment starts with a residual that does not shrink with its size (0.12 to 0.21 N). The new option value friction_anchor='return_map_law' (default unchanged) places the anchors with the normal of the force law: the first residual is proportional to the increment size (0.0514 N at 5e-3, 0.0128 N at 1.25e-3); the release step takes 100 increments / 396 iterations and 199 / 764, without a cut or a cycle acceptance (before: 186 / 3545, then the stall). Rule E = C + this option: release-step noise 0.03, increment effect 0.03, tolerance effect 0.01 of the bound (before 0.2, 11.2, 1.4, measured to t 2.935); the five gates pass; four full runs finish. Not solved: the dynamic window steps. Tolerance ladder of the windows with E: deck tolerances against / 10: 2.9 times the bound (9.5 in the rotation step); / 10 against / 100: 106 (144). By time: the two looser levels accept the second increment of the rotation step with residuals of 0.05 and 0.03 N and stay 2.7e-3 mm away from the / 100 level from there on (1.6e-4 mm at the end of the window, 0.24 of the bound there); balance 2.3e-3 at deck tolerances. So the open piece of V6 is the stop rule of the dynamic steps (the deck gives no residual test). Platform pending item 83."
   },
   "V7": {
    "status": "PASSED",
@@ -34,12 +41,14 @@
   "V8": {
    "status": "FAILED",
    "audit": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
-   "note": "registered 2026-12-14 (own decks; the public models named in the plan were not used): on two decks with meshes that do not match, every gpufe configuration is above 1 % (largest element stress deviation: node rule 10 to 16 %, integration-point options 7 to 11 % and 5 to 7 % on matching meshes, where the node rule is exact); FEBio itself 0.27 % and 1.2 %. The third deck (triangle master, described only) is void: its tetrahedral mesh was not conforming (v0809_meshcheck_nl3.json). Development with a conforming triangle master (no verdict): FEBio 1.4 to 4.9 %, integration-point options equal to FEBio, node rule 10 to 19 %"
+   "note": "registered 2026-12-14 (own decks; the public models named in the plan were not used): on two decks with meshes that do not match, every gpufe configuration is above 1 % (largest element stress deviation: node rule 10 to 16 %, integration-point options 7 to 11 % and 5 to 7 % on matching meshes, where the node rule is exact); FEBio itself 0.27 % and 1.2 %. The third deck (triangle master, described only) is void: its tetrahedral mesh was not conforming (v0809_meshcheck_nl3.json). Development with a conforming triangle master (no verdict): FEBio 1.4 to 4.9 %, integration-point options equal to FEBio, node rule 10 to 19 %",
+   "accepted": "no configuration passes uniform pressure within 1 %: the general answer of the PI of 2026-12-22 (\"all as recommended\"), platform pending item 61, option A; own decks in place of the public model: pending item 62, option A"
   },
   "V9": {
    "status": "FAILED_PART",
    "audit": "results/gpufe_verify/v2/GPUFE_V8V9_CONCLUSION_AUDIT.md",
-   "note": "registered 2026-12-14 (own decks): the shipped defaults (static steps: rounding 0.005 mm) not passed, contact width 1.03 and 1.21 elements too large, load 20 and 25 % above FEBio; with the rounding of the dynamic production steps (contact_delta=1e-5, not the static default) the node rule and both integration-point options are within 1 % of the Hertz peak pressure and 0.5 element of the width (FEBio: 3 %, 0.34 element)"
+   "note": "registered 2026-12-14 (own decks): the shipped defaults (static steps: rounding 0.005 mm) not passed, contact width 1.03 and 1.21 elements too large, load 20 and 25 % above FEBio; with the rounding of the dynamic production steps (contact_delta=1e-5, not the static default) the node rule and both integration-point options are within 1 % of the Hertz peak pressure and 0.5 element of the width (FEBio: 3 %, 0.34 element)",
+   "accepted": "the shipped default fails in static steps (rounding 0.005 mm) and passes with 1e-5 mm: the general answer of the PI of 2026-12-22 (\"all as recommended\"), platform pending item 61, option A; own decks: pending item 62, option A"
   },
   "V10": {
    "status": "OPEN"
@@ -70,7 +79,7 @@
   "V16": {
    "status": "FAILED_PART",
    "audit": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md",
-   "note": "registered 2026-12-14 (three sliding decks on which FEBio keeps the fixed increments; only the third carries a difference to explain: on the first two the shipped defaults already agree with FEBio to 0.32 % and 0.31 %, whatever the anchor rule): gpufe with FEBio's anchor rule (a new stick point for every node in every increment, and again after the first line search; put in by the test program) differs from FEBio 4 as shipped by 0.32 %, 0.31 % and 1.05 % of mu (threshold 1 %): the third deck is above the threshold, on the sliding plateau. Without the second reset the third deck differs by 10.4 %, with the shipped defaults by 7.4 %. Second pair (not in the plan, pending item 65): return_map against the stick-memory FEBio build 0.39 % on one deck, 19.2 % on the second (that FEBio run dips to 0.24), not computable on the third (that FEBio run does not finish)"
+   "note": "registered 2026-12-14 (three sliding decks on which FEBio keeps the fixed increments; only the third carries a difference to explain: on the first two the shipped defaults already agree with FEBio to 0.32 % and 0.31 %, whatever the anchor rule): gpufe with FEBio's anchor rule (a new stick point for every node in every increment, and again after the first line search; put in by the test program) differs from FEBio 4 as shipped by 0.32 %, 0.31 % and 1.05 % of mu (threshold 1 %): the third deck is above the threshold, on the sliding plateau. Without the second reset the third deck differs by 10.4 %, with the shipped defaults by 7.4 %. Second pair (not in the plan, pending item 65): return_map against the stick-memory FEBio build 0.39 % on one deck, 19.2 % on the second (that FEBio run dips to 0.24), not computable on the third (that FEBio run does not finish) The two differences from the plan (a second pairing added; three of the eight decks) were accepted by the general answer of the PI of 2026-12-22 (\"all as recommended\"), platform pending item 65, option A."
   },
   "V17": {
    "status": "NOT_GPUFE"
@@ -223,9 +232,46 @@
    "item": "V16",
    "verdict": "不通過",
    "audit": "results/gpufe_verify/v2/GPUFE_V16_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V5",
+   "item": "V5",
+   "verdict": "無法判定",
+   "audit": "results/gpufe_verify/v2/GPUFE_V5_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V5D",
+   "item": "V5",
+   "verdict": "無法判定",
+   "audit": "results/gpufe_verify/v2/GPUFE_V5D_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V1B",
+   "item": "V1",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V1B_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V1D",
+   "item": "V1",
+   "verdict": "通過",
+   "audit": "results/gpufe_verify/v2/GPUFE_V1D_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V5E",
+   "item": "V5",
+   "verdict": "算不出",
+   "audit": "results/gpufe_verify/v2/GPUFE_V5E_CONCLUSION_AUDIT.md"
+  },
+  {
+   "name": "V5F",
+   "item": "V5",
+   "verdict": "算不出",
+   "audit": "results/gpufe_verify/v2/GPUFE_V5F_CONCLUSION_AUDIT.md"
   }
  ],
  "withheld_records": [
+  "results/gpufe_verify/v2/GPUFE_V1B_CONCLUSION_AUDIT.md",
   "results/gpufe_verify/v2/GPUFE_V20B_CONCLUSION_AUDIT.md",
   "results/gpufe_verify/v2/GPUFE_V20_CONCLUSION_AUDIT.md"
  ]

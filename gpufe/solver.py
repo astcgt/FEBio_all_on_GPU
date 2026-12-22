@@ -103,18 +103,22 @@ class Solver:
             for e, row in enumerate(conn):
                 for n in row:
                     if n in need: node_el.setdefault(n, []).append((bi, e))
-        eps = []
+        eps = []; miss = 0
         for f in faces:
             fs = set(f.tolist()); cand = node_el.get(f[0], [])
             own = next(((bi, e) for bi, e in cand if fs <= set(self.m['blocks_mech'][bi][0][e].tolist())), None)
             P = X[f]
             nrm = np.cross(P[1] - P[0], P[2] - P[0]) if len(f) == 3 else np.cross(P[2] - P[0], P[3] - P[1])
             A = 0.5 * np.linalg.norm(nrm); n = nrm / (2 * A)
-            if own is None: eps.append(0.0); continue
+            if own is None: eps.append(0.0); miss += 1; continue
             conn, D, V = self.m['blocks_mech'][own[0]]
             Sv = np.linalg.inv(D); v = np.array([n[0]**2, n[1]**2, n[2]**2, sh * n[0] * n[1], sh * n[1] * n[2], sh * n[2] * n[0]])
             En = 1.0 / (v @ Sv @ v)
             eps.append(En * A / V[own[1]])
+        if miss:                                                          # no silent penalty 0 (verification plan V1)
+            raise ValueError(f'auto penalty: {miss} of {len(faces)} facets of a contact surface are not a face of a deformable element; FEBio takes the '
+                             'penalty from the element that owns the facet, gpufe has no value for these facets (a surface on a rigid body, or a facet '
+                             'that is not an element face)')
         return np.array(eps)
 
     def _node_eps(self, faces, eps_f):
@@ -154,7 +158,8 @@ class Solver:
                                      slave_normal=self.o['contact_normal'] == 'slave')   # 'slave': FEBio's contact direction (normal of the slave facet at the point)
                 else: p = contact.Pass(slave, master, X, self._node_eps(slave, eps_f), self.dev, kind, mu=mu, search_radius=sr)
                 p.name = c['name']; p.plc = plc; p.init_time = init; p.tied_done = False
-                if self.o['friction_anchor'] not in ('projection', 'return_map'): raise ValueError('friction_anchor: %r' % (self.o['friction_anchor'],))
+                if self.o['friction_anchor'] not in ('projection', 'return_map', 'return_map_law'): raise ValueError('friction_anchor: %r' % (self.o['friction_anchor'],))
+                p.rmap_law = self.o['friction_anchor'] == 'return_map_law'   # return mapping with the normal of the force law (contact.Pass.set_anchor)
                 p.rmap = self.o['friction_anchor'] == 'return_map'   # anchor of a node that slipped: its projection (default) or the friction limit (contact.Pass.set_anchor)
                 p.mu0 = mu; p.mu_lc = c.get('fric_lc') if kind == 'sliding' else None      # friction coefficient = mu0 * load curve
                 p.laugon = kind == 'sliding' and bool(c.get('laugon', 0)); p.atol = c.get('tolerance', 0.1)   # FEBio augmented Lagrangian
@@ -258,7 +263,11 @@ class Solver:
             elif b['kind'] == 'fix':
                 ids = torch.tensor(self.feb['nodesets'][b['node_set']], device=self.dev)
                 for d in b['bc']: fixed[ids, TRA[d]] = True
-            elif b['kind'] == 'rigid_fixed': rmode[b['mat']][b['bc']] = 'fixed'
+            elif b['kind'] == 'rigid_fixed':
+                rb = self.rb[b['mat']]; d = b['bc']                   # FEBio removes the equation: the dof keeps the value it has. Here a fixed dof is
+                moved = (abs(float((rb['c'] - rb['com0'])[TRA[d]])) if d in TRA else float((rb['R'] - torch.eye(3, dtype=DT, device=self.dev)).abs().max())) > 1e-12
+                if moved: raise NotImplementedError(f"rigid body {rb['name']}: {d} is fixed in step {step['name']} after it moved (it would be put back to zero)")   # set to zero
+                rmode[b['mat']][b['bc']] = 'fixed'
             elif b['kind'] == 'rigid_prescribed':
                 rmode[b['mat']][b['bc']] = 'presc'; bb = dict(b)
                 if b.get('relative'):                                 # FEBio FERigidPrescribedBC::Activate: offset = the value at activation
@@ -286,6 +295,8 @@ class Solver:
         # nodes of a rigid body with all 6 dofs fixed are simply fixed
         self.presc = presc_lc                                        # fixes are zero displacement (FEBio 'fix')
         self._update_fixed_val()
+        if step['loads'] and len(self.feb['steps']) > 1:              # FEBio switches the loads of a step off at its end; here they would stay on
+            raise NotImplementedError(f"surface loads inside step {step['name']} of a deck with {len(self.feb['steps'])} steps (only global loads, or one step)")
         for L in step['loads']: self._add_pressure(L)
 
     def _update_friction(self):
