@@ -3,6 +3,7 @@
 # GPUFE_V2A conclusion audit
 
 **Audit time**: 2026-12-23 05:15 (+0800)
+**Revision**: revised the same day at 06:0x after the second independent audit (wording narrowed, proviso as written in the registration, step 11 added); at 07:4x the re-pinning of cores by the operations agent was added to step 10. The verdict did not change.
 **Matching pre-registration**: results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md
 **Verdict**: passed (通過)
 
@@ -45,7 +46,7 @@ This verdict covers only the element stress (material law plus kinematics). The 
 7. The few largest rel values all fall in cage blocks with very small stress at t 1.0 and 1.5, at 1.2 to 1.6 times the noise floor, so it cannot be told whether they are real differences. The blocks of bone and of material 5 have rel 4.3e-7 to 6.0e-6, which is 1.8 to 11 times the noise floor; the loaded cage blocks of the last state have rel 3.0e-8 to 6.8e-7, which is 1.8 to 13 times the noise floor. This means there is a small repeatable difference between the two sides (at most 6e-6), and its cause was not investigated (evidence: results/gpufe_verify/v2/v02a_reg_p066.json)
 8. Only listed, not in the verdict: the relative difference of the resultant force and the resultant moment on the driven rigid bodies is 4.5e-8 to 5.9e-7 and 1.4e-7 to 4.9e-7 (evidence: results/gpufe_verify/v2/v02a_reg_p146.json)
 9. Predictions right or wrong: 1 is right (24.7 and 23.1 minutes). 2 is right. 3 is half right: bone ≤ 6.0e-6, judged cage blocks ≤ 1.4e-5, verdict passed; but the not-judged cage_mix_0.25 of p146 reads 5.8e-5 at t 1.5, above the 5e-5 that I wrote. 4 did not happen: the new mixture ratios and the dynamic steps did not make the judged cage blocks read a large rel. 5 is right (≤ 6e-7) (evidence: results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md)
-10. Deviations and usage, recorded as they are: what I ran is the copy with the added output requests, and the copy itself has no h24 record (the source case is valid today); the placeholder `hold_v02a_reg` in the shared scheduler was admitted only at 04:31:33 while FEBio started at 04:21:08, so for about 10 minutes the ledger was short by 4 threads. Usage: FEBio run time 0.80 hours registered plus 0.19 hours development, 0.99 hours in total (bound 2 hours; about 4.3 when converted to core-hours); the two registered GPU comparisons took about 101 seconds in total (bound 0.5 hours; the development comparisons were not timed one by one) (evidence: results/gpufe_verify/v2/logs/v02a_reg_p146.before.txt)
+10. Deviations and usage, recorded as they are: what I ran is the copy with the added output requests, and the copy itself has no h24 record (the source case is valid today); the placeholder `hold_v02a_reg` in the shared scheduler was admitted only at 04:31:33 while FEBio started at 04:21:08, so for about 10 minutes the ledger was short by 4 threads. Usage: FEBio run time 0.80 hours registered plus 0.19 hours development, 0.99 hours in total (bound 2 hours; about 4.3 when converted to core-hours); the two registered GPU comparisons took about 101 seconds in total (bound 0.5 hours; the development comparisons were not timed one by one). One more thing, not done by me: the operations agent of the evolution repository, which makes a round every hour, re-pinned the 4 threads of this FEBio process to cores 32 to 35 at 05:10 (about 20 seconds before the lane stopped the FEBio run of p146) (its record: the line of 2026-12-23 05:07 in work/ops/foreman_actions.log). A registered run was touched from outside while it ran, and this is recorded as it is; the reason why the verdict is not affected: gpufe is compared on the very state that FEBio itself printed, the choice of cores does not change the comparison "the same state, stress computed once by each side", and the three states used (t ≤ 1.995) were all printed before the run was stopped (evidence: results/gpufe_verify/v2/logs/v02a_reg_p146.before.txt)
 11. Deviation in the wording of the proviso (words added only after the results, recorded as they are): the third clause of the proviso fixed in the registration is "the rigid resultant has only a development number of one static design". The registered runs also printed the rigid-body resultant of these two dynamic designs (step 8; only listed, and it contains an inertia term that was not checked). Each record writes the registered clause as it is, and then marks this set of numbers separately as "also listed by the registered runs"; it does not change the verdict, and it is not the registered proviso (evidence: results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md)
 
 ## 5. Scale
@@ -73,6 +74,7 @@ This verdict covers only the element stress (material law plus kinematics). The 
 # GPUFE_V2A 結論稽核
 
 **稽核時間**：2026-12-23 05:15 (+0800)
+**修訂**：同日 06:0x 依第二次獨立稽核修訂（用詞收窄、但書照註冊原文、加第 11 步）；07:4x 補記第 10 步的維運代理改綁核心。判定沒有變。
 **對應預先註冊**：results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md
 **判定**：通過
 
@@ -115,7 +117,7 @@ GPUFE_V2A（同一個變形狀態，兩邊各算元素應力）判「通過」�
 7. 最大的幾個 rel 都落在 t 1.0、1.5 應力很小的籠子塊，是噪音底的 1.2 到 1.6 倍，分不出是不是真的差。骨頭與材料 5 的塊 rel 4.3e-7 到 6.0e-6，是噪音底的 1.8 到 11 倍；最後一個狀態受力的籠子塊 rel 3.0e-8 到 6.8e-7，是噪音底的 1.8 到 13 倍。這表示兩邊有一個重複得出來的小差（最大 6e-6），原因沒有查（證據：results/gpufe_verify/v2/v02a_reg_p066.json）
 8. 只列出、不進判定：受驅動剛體的合力與合力矩相對差 4.5e-8 到 5.9e-7 與 1.4e-7 到 4.9e-7（證據：results/gpufe_verify/v2/v02a_reg_p146.json）
 9. 預測對錯：1 對（24.7 與 23.1 分鐘）。2 對。3 對一半：骨頭 ≤ 6.0e-6、有判的籠子塊 ≤ 1.4e-5、判定通過；但沒有判的 p146 cage_mix_0.25 在 t 1.5 讀到 5.8e-5，超過我寫的 5e-5。4 沒有發生：新的混合比例與動態步沒有讓有判的籠子塊讀到大的 rel。5 對（≤ 6e-7）（證據：results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md）
-10. 偏離與用量照實記：我跑的是加了輸出要求的副本，副本本身沒有 h24 紀錄（原案例今天有效）；共用排程器的佔位 `hold_v02a_reg` 到 04:31:33 才被接受，FEBio 04:21:08 就啟動，帳面有約 10 分鐘少記 4 個執行緒。用量：FEBio 執行時間註冊 0.80 小時加開發 0.19 小時，共 0.99 小時（上限 2 小時；換成核小時約 4.3）；註冊的 GPU 比對兩次共約 101 秒（上限 0.5 小時；開發的比對沒有逐次計時）（證據：results/gpufe_verify/v2/logs/v02a_reg_p146.before.txt）
+10. 偏離與用量照實記：我跑的是加了輸出要求的副本，副本本身沒有 h24 紀錄（原案例今天有效）；共用排程器的佔位 `hold_v02a_reg` 到 04:31:33 才被接受，FEBio 04:21:08 就啟動，帳面有約 10 分鐘少記 4 個執行緒。用量：FEBio 執行時間註冊 0.80 小時加開發 0.19 小時，共 0.99 小時（上限 2 小時；換成核小時約 4.3）；註冊的 GPU 比對兩次共約 101 秒（上限 0.5 小時；開發的比對沒有逐次計時）。另有一件不是我做的事：evo 每小時巡一次的維運代理在 05:10（p146 的 FEBio 被跑道停掉前約 20 秒）把這個 FEBio 程序的 4 個執行緒改綁到核心 32 到 35（它的紀錄：work/ops/foreman_actions.log 的 2026-12-23 05:07 那一行）。註冊運算進行中被外部動過，照實記；判定不受影響的理由：gpufe 比的是 FEBio 自己印出來的那個狀態，綁哪幾顆核心不改變「同一個狀態兩邊各算一次應力」這個比較，而且用到的三個狀態（t ≤ 1.995）都在運算被停之前印出（證據：results/gpufe_verify/v2/logs/v02a_reg_p146.before.txt）
 11. 但書文字的偏離（結果之後才加的字，照實記）：註冊寫死的但書第三句是「剛體合力只有一個靜態設計的開發數字」。註冊運算也印了這兩個動態設計的剛體合力（第 8 步；只列出，裡面含沒有檢驗的慣性項）。各紀錄把註冊的原句照寫，再另外標明「註冊運算另外列出」這組數字；它不改變判定，也不是註冊的但書（證據：results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md）
 
 ## 五、尺度
