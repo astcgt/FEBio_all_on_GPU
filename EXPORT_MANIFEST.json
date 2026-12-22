@@ -1,5 +1,5 @@
 {
- "source_commit": "c4da3f7",
+ "source_commit": "7485d1d",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,11 +7,11 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "0ae60e5faa8b36bcc9205a8e5a944ca4e6c61cccbb689620843c2ab01e7989ae"
+   "sha256": "06cbf50d8b50c6b60d5c51c9e4adcb9373be7d0346915ae65052cfd1f0912a9f"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
-   "sha256": "74f3a43259be8bc3c0172804d44e72e36deae170040e900ca2051f457857cac3"
+   "sha256": "263ab6394b27a3d103aeab57031ee4743938aefd4e514aa74192bacb0c6d745a"
   },
   "gpufe/feb.py": {
    "source": "gpufe/feb.py",
@@ -87,7 +87,7 @@
   },
   "gpufe/verify/status.py": {
    "source": "gpufe/verify/status.py",
-   "sha256": "4dcb1568b47052ffa8951d13c9d2049493b2e37e71074394f2f902a7b22d311e"
+   "sha256": "76f162b96e0ddc90c4fb4f9905f724e4cf0093b8d524a4443af69721415d4417"
   },
   "gpufe/verify/v01_reader_audit.py": {
    "source": "gpufe/verify/v01_reader_audit.py",
@@ -327,7 +327,7 @@
   },
   "results/gpufe_verify/status.json": {
    "source": "results/gpufe_verify/status.json",
-   "sha256": "166241652545da089cc55f70bbdb0846e02852972621b35f17aeaf004f270205"
+   "sha256": "34338879e5f9c777122641d806d4a0f5aa2bf478cf8c6643c24ff5d8df306f86"
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
@@ -432,6 +432,10 @@
   "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md",
    "sha256": "743a1f9903ce929e55d579127bff8f3d3bbca6f3a0c5e65435d27287d7ef61f9"
+  },
+  "results/gpufe_verify/v2/GPUFE_V2A_CONCLUSION_AUDIT.md": {
+   "source": "results/gpufe_verify/v2/GPUFE_V2A_CONCLUSION_AUDIT.md",
+   "sha256": "d4cfe3627453cc33b75f8b3c3d5f7a6bab70d45f7c0dc194451f96f513229d1b"
   },
   "results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V2A_PREREGISTRATION.md",
@@ -845,6 +849,10 @@
   },
   {
    "file": "results/gpufe_verify/v2/GPUFE_V22_PREREGISTRATION.md",
+   "why": "complete English translation placed first; Chinese original unchanged below"
+  },
+  {
+   "file": "results/gpufe_verify/v2/GPUFE_V2A_CONCLUSION_AUDIT.md",
    "why": "complete English translation placed first; Chinese original unchanged below"
   },
   {
