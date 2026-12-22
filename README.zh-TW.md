@@ -22,7 +22,7 @@
 每一項的表格與每份結論稽核的連結在 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md)；
 驗證計畫（含每一項的通過規則）在 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md)。
 這些紀錄原本用繁體中文寫；每份 Markdown 紀錄前面是完整的英文翻譯，後面是中文原文。
-上面的狀態句是匯出時（來源 commit 85af605）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
+上面的狀態句是匯出時（來源 commit a6f2973）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
 自動產生的，不是手打的。
 
 ## 求解器做什麼
@@ -56,7 +56,7 @@ CUDA_VISIBLE_DEVICES=0 python gate1d_stick_memory.py # 黏著的介面在循環�
 CUDA_VISIBLE_DEVICES=0 python gate1e_dynamic.py     # 動態步驟，對 FEBio，同一種時間積分
 ```
 
-從這個 repo 的乾淨複本重跑 gate 檢查，5 個裡 5 個通過；和附帶報告的最大差，是同一個量最大值的 1e-08（若除以該值本身，最大到 1.9，發生在接近零的值上）（`gate1_patch.py` 有一個彈簧案例需要研究模型，所以跳過）：見
+從這個 repo 的乾淨複本重跑 gate 檢查，5 個裡 5 個通過；和附帶報告的最大差，是同一個量最大值的 6e-09（若除以該值本身，最大到 2.0，發生在接近零的值上）（`gate1_patch.py` 有一個彈簧案例需要研究模型，所以跳過）：見
 [results/gpufe_verify/fresh_clone_reproduction.json](results/gpufe_verify/fresh_clone_reproduction.json)。
 
 解你自己的模型：

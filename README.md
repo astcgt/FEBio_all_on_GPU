@@ -23,7 +23,7 @@ for development and cross-checks only. The item table with links to every conclu
 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md); the plan with every pass rule is
 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md). The records were written in Traditional Chinese; each
 Markdown record carries a complete English translation first and the Chinese original below it. The status lines above are generated from
-[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit 85af605), not typed.
+[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit a6f2973), not typed.
 
 ## What the solver does
 
@@ -56,7 +56,7 @@ CUDA_VISIBLE_DEVICES=0 python gate1d_stick_memory.py # a sticking interface must
 CUDA_VISIBLE_DEVICES=0 python gate1e_dynamic.py     # dynamic step vs FEBio, same time integration
 ```
 
-5 of 5 gate checks passed when rerun from a fresh clone of this repository; the largest difference from the shipped reports was 1e-08 of the largest value of the same quantity (relative to the value itself, up to 1.9, on values near zero) (one spring case of `gate1_patch.py` needs the study model and was skipped): see
+5 of 5 gate checks passed when rerun from a fresh clone of this repository; the largest difference from the shipped reports was 6e-09 of the largest value of the same quantity (relative to the value itself, up to 2.0, on values near zero) (one spring case of `gate1_patch.py` needs the study model and was skipped): see
 [results/gpufe_verify/fresh_clone_reproduction.json](results/gpufe_verify/fresh_clone_reproduction.json).
 
 To solve your own model:
