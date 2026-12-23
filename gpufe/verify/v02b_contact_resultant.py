@@ -75,7 +75,7 @@ for law, opt in LAWS.items():
             elif '_FC' in p.name: fj.setdefault(p.name, []).append([float(v) for v in fs.sum(0)])
         out['cage_out_of_balance'] = [float(v) for v in tot]; out['facet_joints'] = fj
         rep['states'].setdefault(key, dict(febio=fe))[law] = out
-        if first:                                                         # FEBio forms the tie again at the restart
+        if first:                                                         # first state of the restart
             for p in s.passes:
                 if p.kind == 'tied': p.tie(x)
             first = False

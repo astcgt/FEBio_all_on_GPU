@@ -1,5 +1,5 @@
 {
- "source_commit": "b2d9157",
+ "source_commit": "d39c7e3",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,7 +7,7 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "4ecf506bb80863ae951a52f1602b93f349b8e426cc856c1a6c3f458915e3f6d2"
+   "sha256": "0568724ee0fe7a1e7c2a766bf69276fc0e4228fd770117b42495546695d751b4"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
@@ -77,9 +77,13 @@
    "source": "gpufe/verify/prov.py",
    "sha256": "9d3fc7bb01bc65e3955f578b1a08a6a8a61a5c5052792f3389806889d77378e9"
   },
+  "gpufe/verify/refine_check.py": {
+   "source": "gpufe/verify/refine_check.py",
+   "sha256": "621f08bd3c215623c8408e5533975f4074070227d805e5905119ee9b598130d9"
+  },
   "gpufe/verify/regrun.sh": {
    "source": "gpufe/verify/regrun.sh",
-   "sha256": "8a2e143c80436b5ad2e58d5f21456956cb059a6e31706ceabfa3486e812ffbaa"
+   "sha256": "4a029f6f7363135800306b72a6857f33e27c6cb64a4bf3404d26dd31dd05e118"
   },
   "gpufe/verify/statefp.py": {
    "source": "gpufe/verify/statefp.py",
@@ -87,7 +91,7 @@
   },
   "gpufe/verify/status.py": {
    "source": "gpufe/verify/status.py",
-   "sha256": "76f162b96e0ddc90c4fb4f9905f724e4cf0093b8d524a4443af69721415d4417"
+   "sha256": "b9cce8b5ecc5712829f706b349c6cf3ad86805fac932b2a0dcdba85279ad3544"
   },
   "gpufe/verify/v01_reader_audit.py": {
    "source": "gpufe/verify/v01_reader_audit.py",
@@ -127,7 +131,7 @@
   },
   "gpufe/verify/v02b_contact_resultant.py": {
    "source": "gpufe/verify/v02b_contact_resultant.py",
-   "sha256": "65dc37e4a65d3f24928e5f07fcbe9eb244d615508c9990a7057f4f1b55ab48cc"
+   "sha256": "24f017accddc948dab979371315e3f3eb7bc07f1ccb6e703c22c02f448961b8e"
   },
   "gpufe/verify/v02b_febio_facts.py": {
    "source": "gpufe/verify/v02b_febio_facts.py",
@@ -220,6 +224,10 @@
   "gpufe/verify/v06i_headroom_read.py": {
    "source": "gpufe/verify/v06i_headroom_read.py",
    "sha256": "af751eb3870df5cf8918096cdc9fe72ebe0f95829449ef9dfc21a9d62e9557e8"
+  },
+  "gpufe/verify/v06j_first_increment_read.py": {
+   "source": "gpufe/verify/v06j_first_increment_read.py",
+   "sha256": "af0e3ac5c102ed12f4150f18e6f00f9b44e07e3e080218a11bbb1270aec086ec"
   },
   "gpufe/verify/v06r_release_read.py": {
    "source": "gpufe/verify/v06r_release_read.py",
@@ -343,7 +351,7 @@
   },
   "results/gpufe_verify/status.json": {
    "source": "results/gpufe_verify/status.json",
-   "sha256": "925aab2948911b2826f9776f948522c6df67a855aca3c1984fa36cfe0252f93c"
+   "sha256": "be2f852ad2594748553c3e79e7fabae967cbd7a658d3d37ff235b1c9e8aaaac1"
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
@@ -694,6 +702,10 @@
   {
    "file": "gpufe/verify/status.py",
    "why": "same"
+  },
+  {
+   "file": "gpufe/verify/v02b_contact_resultant.py",
+   "why": "comment that names a FEBio finding not yet released"
   },
   {
    "file": "gpufe/verify/v12_stick_hold.py",
