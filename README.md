@@ -26,7 +26,7 @@ cross-checks only, and closing the plan did not change that. The item table with
 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md); the plan with every pass rule is
 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md). The records were written in Traditional Chinese; each
 Markdown record carries a complete English translation first and the Chinese original below it. The status lines above are generated from
-[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit d39c7e3), not typed.
+[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit 8f01d62), not typed.
 
 ## What the solver does
 

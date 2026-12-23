@@ -1,5 +1,5 @@
 {
- "source_commit": "d39c7e3",
+ "source_commit": "8f01d62",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,7 +7,7 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "0568724ee0fe7a1e7c2a766bf69276fc0e4228fd770117b42495546695d751b4"
+   "sha256": "9d01bfdc97b45af83b8a72d41bd308572d9ebcbc84393fba9fe4b200c9f37f70"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
