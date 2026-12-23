@@ -1,5 +1,5 @@
 {
- "source_commit": "2d6bfc5",
+ "source_commit": "b2d9157",
  "files": {
   "common/xplt.py": {
    "source": "common/xplt.py",
@@ -7,7 +7,7 @@
   },
   "docs/GPUFE_VERIFICATION_PLAN.md": {
    "source": "docs/GPUFE_VERIFICATION_PLAN.md",
-   "sha256": "242ab0f41fdba09f4c8a0191b86bcfb06a531e1fd6cac9ea3f688d8c4e0777ad"
+   "sha256": "4ecf506bb80863ae951a52f1602b93f349b8e426cc856c1a6c3f458915e3f6d2"
   },
   "gpufe/contact.py": {
    "source": "gpufe/contact.py",
@@ -343,7 +343,7 @@
   },
   "results/gpufe_verify/status.json": {
    "source": "results/gpufe_verify/status.json",
-   "sha256": "e46c3ee2cace2b533fb3d799ab0078cb0e8f0900322965496cb8990c74f51e99"
+   "sha256": "925aab2948911b2826f9776f948522c6df67a855aca3c1984fa36cfe0252f93c"
   },
   "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_CTL2X_CONCLUSION_AUDIT.md",
@@ -355,7 +355,7 @@
   },
   "results/gpufe_verify/v2/GPUFE_HEADROOM_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_HEADROOM_CONCLUSION_AUDIT.md",
-   "sha256": "04bf306f087d850c1a93d46987e0e388b0a8c58c7af26814f3f774851df3c49e"
+   "sha256": "0ba9f240f93c447adf28b993e265b2a703836f82cc58264767c810e0d653cb1d"
   },
   "results/gpufe_verify/v2/GPUFE_HEADROOM_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_HEADROOM_PREREGISTRATION.md",
@@ -523,7 +523,7 @@
   },
   "results/gpufe_verify/v2/GPUFE_V6R_CONCLUSION_AUDIT.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V6R_CONCLUSION_AUDIT.md",
-   "sha256": "c830310f16a731d4a9e67ff69b3b2b36983b5a6c3535dd61d3a6eba81ec6dffe"
+   "sha256": "a5e29a386347a18c652da760343f708e3be260549dba0298e081a540ea608ff1"
   },
   "results/gpufe_verify/v2/GPUFE_V6R_PREREGISTRATION.md": {
    "source": "results/gpufe_verify/v2/GPUFE_V6R_PREREGISTRATION.md",
