@@ -179,6 +179,21 @@
   "study_refs": [],
   "febio": false
  },
+ "gpufe/verify/v06i_headroom_read.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06r_release_read.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
+ "gpufe/verify/v06w_window_read.py": {
+  "missing_modules": [],
+  "study_refs": [],
+  "febio": false
+ },
  "gpufe/verify/v07_repeat.py": {
   "missing_modules": [],
   "study_refs": [],

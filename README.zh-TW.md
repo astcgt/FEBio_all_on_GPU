@@ -22,7 +22,7 @@
 每一項的表格與每份結論稽核的連結在 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md)；
 驗證計畫（含每一項的通過規則）在 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md)。
 這些紀錄原本用繁體中文寫；每份 Markdown 紀錄前面是完整的英文翻譯，後面是中文原文。
-上面的狀態句是匯出時（來源 commit 4d8854e）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
+上面的狀態句是匯出時（來源 commit 2d6bfc5）由 [results/gpufe_verify/status.json](results/gpufe_verify/status.json)
 自動產生的，不是手打的。
 
 ## 求解器做什麼

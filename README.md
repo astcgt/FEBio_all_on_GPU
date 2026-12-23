@@ -23,7 +23,7 @@ for development and cross-checks only. The item table with links to every conclu
 [results/gpufe_verify/VERIFICATION.md](results/gpufe_verify/VERIFICATION.md); the plan with every pass rule is
 [docs/GPUFE_VERIFICATION_PLAN.md](docs/GPUFE_VERIFICATION_PLAN.md). The records were written in Traditional Chinese; each
 Markdown record carries a complete English translation first and the Chinese original below it. The status lines above are generated from
-[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit 4d8854e), not typed.
+[results/gpufe_verify/status.json](results/gpufe_verify/status.json) at export (source commit 2d6bfc5), not typed.
 
 ## What the solver does
 
